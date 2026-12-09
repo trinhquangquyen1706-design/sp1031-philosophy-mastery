@@ -1,0 +1,34 @@
+import rows from './lessons.tsv?raw'
+import extra from './additional.tsv?raw'
+export const lessons=(rows.trim()+'\n'+extra.trim()).trim().split(/\r?\n/).map(row=>{const [id,c,p,title,goal,quick,deep,scenario,answer,trap,term,fix]=row.split('|');return {id,c:+c,p,title,goal,quick,deep,scenario,answer,trap,term,fix}}).sort((a,b)=>a.c-b.c||parseInt(a.p)-parseInt(b.p))
+export type Lesson=typeof lessons[number]
+export const chapters=['Khái lược về triết học','Chủ nghĩa duy vật biện chứng','Chủ nghĩa duy vật lịch sử']
+export const levels=['Chưa học','Đã đọc','Đang hiểu','Có thể tự giải thích','Đã thành thạo']
+export const lo=[
+['1.1','Hiểu, biết, phân tích và tổng hợp được những nội dung cơ bản của triết học Mác-Lênin.','van-de-co-ban','Lập bảng phân loại theo hai mặt của vấn đề cơ bản.'],
+['1.2','Rút ra được ý nghĩa phương pháp luận của triết học Mác-Lênin.','nguyen-ly','Từ nguyên lý liên hệ phổ biến, giải thích vì sao cần phân biệt liên hệ chủ yếu và thứ yếu.'],
+['2.1','Vận dụng được các nguyên tắc phương pháp luận của triết học Mác – Lênin vào phân tích, nhận định, đánh giá và giải quyết các vấn đề kinh tế - xã hội, cũng như các vấn đề trong chuyên ngành đào tạo.','quan-he-vat-chat','Chọn một tình huống kỹ thuật, nêu dữ kiện, phương án và cách kiểm tra.'],
+['2.2','Xây dựng kỹ năng soạn thảo bài viết, thuyết trình, lập luận, phản biện, xử lý các quan hệ xã hội, hoạt động nhóm, phân công công việc, kiểm tra tiến trình và đánh giá mức độ hoàn thành công việc.','quan-he-san-xuat','Phân công nhóm phân tích tình huống xưởng; trình bày, phản biện và ghi lại ý kiến sửa đổi.'],
+['3.1','Rèn luyện thái độ nghiêm túc, có trách nhiệm và tự giác cho sinh viên.','thuc-tien','Đặt lịch tự ôn; đối chiếu lời giải, ghi lỗi và tự kiểm tra lại.'],
+['3.2','Xây dựng thái độ lạc quan, tin tưởng, kiên định, trung thành và không ngừng phấn đấu của người công dân cho sự nghiệp cách mạng của dân tộc Việt Nam.','con-nguoi','Tự liên hệ trách nhiệm của bản thân với cộng đồng bằng một hoạt động cụ thể.']]
+export const fold=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d').toLowerCase()
+export const comps=[
+['van-de-co-ban','Duy vật','Duy tâm','Cái có trước','Vật chất quyết định ý thức.','Tinh thần hay ý thức là cái có trước.','Phân loại lập trường, không phải đánh giá đạo đức.'],
+['van-de-co-ban','Duy tâm chủ quan','Duy tâm khách quan','Điểm xuất phát','Cảm giác, ý thức của chủ thể.','Tinh thần khách quan tồn tại độc lập với cá nhân.','Cả hai cùng đặt tinh thần lên trước vật chất.'],
+['vat-chat','Duy vật chất phác','Duy vật siêu hình','Cách hình dung vật chất','Đồng nhất vật chất với một hay vài chất cụ thể.','Chịu ảnh hưởng mô hình cơ học, xem xét sự vật chủ yếu trong cô lập.','Duy vật biện chứng khắc phục cả hai giới hạn: vật chất là thực tại khách quan trong vận động và liên hệ.'],
+['chuc-nang','Thế giới quan','Phương pháp luận','Câu hỏi trung tâm','Nhìn thế giới và vị trí con người như thế nào?','Dùng nguyên tắc nào để nhận thức và hành động?','Thế giới quan cung cấp cơ sở cho phương pháp luận.'],
+['phuong-phap','Biện chứng','Siêu hình','Quan hệ và biến đổi','Xem xét sự vật trong liên hệ và phát triển.','Tuyệt đối hóa sự cô lập, tĩnh tại.','Không đánh đồng thí nghiệm có kiểm soát với tư duy siêu hình.'],
+['y-thuc','Nguồn gốc tự nhiên','Nguồn gốc xã hội','Điều kiện hình thành ý thức','Bộ óc người và tác động của thế giới khách quan.','Lao động và ngôn ngữ.','Không quy giản ý thức thành quá trình sinh lý.'],
+['quan-he-vat-chat','Quyết định','Tác động trở lại','Chiều tác động','Vật chất quy định sự hình thành và nội dung ý thức.','Ý thức định hướng hành động thực tiễn biến đổi hiện thực.','Không đối xứng hai chiều thành hai vai trò quyết định ngang nhau.'],
+['luong-chat','Độ và điểm nút','Bước nhảy','Giới hạn hay quá trình','Độ là khoảng thống nhất chất – lượng; điểm nút là giới hạn chuyển hóa.','Bước nhảy là sự chuyển hóa về chất.','Chất phân biệt sự vật; lượng biểu hiện quy mô, trình độ, nhịp độ.'],
+['phu-dinh','Phủ định biện chứng','Phủ định từ bên ngoài','Nguồn gốc biến đổi','Do mâu thuẫn bên trong, có kế thừa.','Tác động ngoài có thể đơn thuần chấm dứt sự tồn tại.','Không phải bất cứ sự mất đi nào cũng là phát triển.'],
+['nhan-thuc','Cảm tính','Lý tính','Hình thức phản ánh','Cảm giác, tri giác, biểu tượng; hình ảnh cụ thể.','Khái niệm, phán đoán, suy luận; khái quát bản chất.','Cùng nằm trong quá trình nhận thức dựa trên thực tiễn.'],
+['quan-he-san-xuat','Lực lượng sản xuất','Quan hệ sản xuất','Mặt của sản xuất','Năng lực thực tiễn kết hợp người lao động và tư liệu sản xuất.','Quan hệ giữa người với người trong sản xuất.','Công nghệ mới không tự động thay đổi chế độ sở hữu.'],
+['san-xuat','Người lao động','Công cụ lao động','Vai trò','Chủ thể có tri thức và kỹ năng; giữ vai trò quyết định.','Phương tiện tác động lên đối tượng; biểu hiện trình độ kỹ thuật.','Máy chỉ phát huy năng lực trong quá trình sản xuất cụ thể.'],
+['co-so-ha-tang','Cơ sở hạ tầng','Kiến trúc thượng tầng','Kinh tế hay thiết chế','Toàn bộ quan hệ sản xuất tạo thành cơ cấu kinh tế.','Quan điểm xã hội và các thiết chế tương ứng.','Luật tác động trở lại kinh tế nhưng không thay vai trò quyết định của cơ sở kinh tế.'],
+['ton-tai-xa-hoi','Tồn tại xã hội','Ý thức xã hội','Vật chất hay tinh thần','Điều kiện sinh hoạt vật chất, trước hết là phương thức sản xuất.','Đời sống tinh thần phản ánh tồn tại xã hội.','Tập quán có thể lạc hậu khi điều kiện sản xuất đã thay đổi.'],
+['con-nguoi','Phương diện sinh học','Phương diện xã hội','Điều kiện sống','Cơ thể và các quá trình sinh học.','Lao động, ngôn ngữ và những quan hệ lịch sử cụ thể.','Hai phương diện thống nhất; không tách thành hai con người.']]
+export type Note={id:string;lesson:string;q:string;choices:string;chosen:string;correct:string;reason:string;comment:string;ok:boolean;img:string}
+export type State={version:1;progress:Record<string,number>;outcomes:Record<string,number>;due:Record<string,number>;notes:Note[];last:string;dark:boolean}
+export const blank:State={version:1,progress:{},outcomes:{},due:{},notes:[],last:'',dark:false}
+export function valid(x:unknown):x is State{if(!x||typeof x!=='object')return false; const v=x as State,ids=lessons.map(l=>l.id);const map=(m:Record<string,number>,keys:string[],max:number)=>m&&typeof m==='object'&&!Array.isArray(m)&&Object.entries(m).every(([k,n])=>keys.includes(k)&&Number.isSafeInteger(n)&&n>=0&&n<=max);return v.version===1&&typeof v.dark==='boolean'&&(v.last===''||ids.includes(v.last))&&!!map(v.progress,ids,4)&&!!map(v.due,ids,9e15)&&!!map(v.outcomes,lo.map(l=>l[0]),4)&&Array.isArray(v.notes)&&v.notes.every(n=>n&&ids.includes(n.lesson)&&typeof n.ok==='boolean'&&['id','q','choices','chosen','correct','reason','comment','img'].every(k=>typeof n[k as keyof Note]==='string')&&(!n.img||/^data:image\/(png|jpeg|webp);base64,/.test(n.img)))}

@@ -1,0 +1,1 @@
+import ts from 'typescript-eslint';export default ts.config({ignores:['dist/**','evidence/**','node_modules/**']},...ts.configs.recommended,{files:['src/**/*.{ts,tsx}'],rules:{'@typescript-eslint/no-unused-vars':'error'}})
