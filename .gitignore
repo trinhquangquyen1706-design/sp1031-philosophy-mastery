@@ -6,3 +6,4 @@ evidence/
 *.pdf
 *.pptx
 *.zip
+.vercel
