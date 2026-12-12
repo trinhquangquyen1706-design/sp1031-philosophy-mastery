@@ -5,6 +5,22 @@ await go('lesson/luong-chat');await p.getByRole('button',{name:'Hiểu sâu'}).c
 await go('check');await p.locator('article .rate select').first().selectOption('2');assert.equal((await state()).hk261['1.1'],2);
 await go('search');await p.locator('#search').fill('quyet dinh');assert.ok(await p.locator('mark').count()>2);console.log('PASS Vietnamese search and outcome status');
 await go('flash');await p.getByText('Lật thẻ',{exact:true}).click();await p.getByText('Khó nhớ · 1 ngày').click();assert.ok(Object.values((await state()).due)[0]>Date.now());console.log('PASS Recall scheduling');
+for(let i=0;i<14;i++){
+ await go('studio/'+i)
+ await p.locator('.stage svg').waitFor()
+ await p.getByText('Xem 2D',{exact:true}).click()
+ await p.getByText('Xem 3D',{exact:true}).click()
+}
+await go('studio/14')
+assert.equal(await p.locator('.space circle').count(),35)
+await go('studio/16')
+await p.locator('.studio select').selectOption('1')
+await p.getByText('Mâu thuẫn',{exact:true}).first().click()
+await p.locator('.slots button').first().click()
+assert.match(await p.locator('.studio [role=status]').innerText(),/1\/3/)
+await go('studio/17')
+assert.equal(await p.locator('.studio select').first().locator('option').count(),35)
+console.log('PASS Studio scenes, knowledge network, recall and 35 short lessons')
 await go('lab');await p.locator('input[type=range]').focus();await p.keyboard.press('End');await p.getByText('Đang chuyển pha',{exact:true}).waitFor();
 await go('map');await p.getByText('Quan hệ & quá trình').click();await p.getByText('+',{exact:true}).click();await p.locator('.chain a').first().click();assert.ok(p.url().endsWith('quan-he-vat-chat'));console.log('PASS Simulation, map zoom and node navigation');
 await go('notes');await p.getByText('Thêm câu vào sổ').click();await p.locator('textarea').first().fill('Sự khác nhau giữa điểm nút và bước nhảy?');await p.getByText('Lưu câu',{exact:true}).click();await p.getByRole('button',{name:'Sửa',exact:true}).click();await p.locator('textarea').first().fill('Phân biệt độ và điểm nút');await p.getByText('Lưu câu',{exact:true}).click();assert.equal((await state()).notes[0].q,'Phân biệt độ và điểm nút');await p.locator('.filters input').fill('diem nut');assert.equal(await p.locator('article').count(),1);

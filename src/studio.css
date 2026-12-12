@@ -1,0 +1,130 @@
+.studio {
+  min-width: 0;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.studio:fullscreen {
+  background: #f9f8f2;
+  color: #183e36;
+  overflow: auto;
+  padding: 4vw;
+}
+.studio .deck,
+.studio .slots {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 12px 0;
+}
+.studio :is(button, a, select, input[type="search"]) {
+  color: inherit;
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+  font: inherit;
+  font-size: 14px;
+  padding: 8px 12px;
+  border: 1px solid #8da49a88;
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+}
+.studio :is([aria-current="page"], button:hover, [aria-pressed="true"]) {
+  background: #245647;
+  color: white;
+}
+.studio button:disabled {
+  opacity: 0.65;
+}
+.studio input[type="range"] {
+  width: 100%;
+  accent-color: #c38c38;
+  display: block;
+  margin: 9px 0;
+}
+.studio .labGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(246px, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.stage,
+.space,
+.settings {
+  border-radius: 18px;
+  padding: 16px;
+}
+.studio .stage,
+.studio .space {
+  background: radial-gradient(ellipse at center, #f9fbf4, #dcebe1);
+  color: #18463e;
+  text-align: center;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.studio svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 53vh;
+  fill: currentColor;
+}
+.studio .settings {
+  display: grid;
+  gap: 10px;
+  border: 1px solid #849d8a66;
+  min-width: 0;
+}
+.studio .settings > * {
+  margin: 0;
+  min-width: 0;
+}
+.studio summary,
+.studio g[role="button"] {
+  cursor: pointer;
+}
+.studio .nodeList {
+  display: grid;
+  max-height: 210px;
+  overflow: auto;
+  gap: 5px;
+}
+.studio .steps div {
+  background: #245647;
+  color: white;
+  padding: 9px;
+  border-radius: 12px;
+  margin: 10px;
+}
+.studio .slots {
+  flex-direction: column;
+  align-items: stretch;
+}
+.studio .slots button {
+  padding: 16px;
+  border-style: dashed;
+}
+.studio .space text {
+  fill: #163d34;
+}
+.studio select option {
+  background: white;
+  color: #173f34;
+}
+@media (max-width: 950px) {
+  .studio .labGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .studio .stage,
+  .studio .space {
+    padding: 10px;
+  }
+  .studio .deck {
+    gap: 4px;
+  }
+  .studio .deck a {
+    font-size: 13px;
+    padding: 7px;
+  }
+}
