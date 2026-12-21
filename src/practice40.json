@@ -1,0 +1,609 @@
+{
+  "title": "Đề luyện 40 câu vận dụng",
+  "sourceFile": "De_luyen_Triet_hoc_Mac_Lenin_40_cau.pdf",
+  "pdf": "./exams/De_luyen_Triet_hoc_Mac_Lenin_40_cau.pdf",
+  "sha256": "6a4b76f575f9f9c28905bd4b8046cc919befc84b2c6743445c9e4595b0bf5c63",
+  "suggestedMinutes": 45,
+  "questions": [
+    {
+      "n": 1,
+      "prompt": "Hội đồng xét danh hiệu Sinh viên 5 tốt không lấy riêng điểm học tập làm căn cứ mà xem xét cả đạo đức, thể lực, tình nguyện và hội nhập. Cách xét này vận dụng nguyên lý nào của phép biện chứng duy vật?",
+      "choices": [
+        "Nguyên lý về sự phát triển",
+        "Nguyên lý về mối liên hệ phổ biến",
+        "Quy luật chuyển hóa từ lượng thành chất",
+        "Quy luật thống nhất và đấu tranh của các mặt đối lập"
+      ],
+      "page": 1,
+      "correct": 1,
+      "why": "Xét nhiều mặt trong mối liên hệ với nhau là vận dụng quan điểm toàn diện, rút ra từ nguyên lý về mối liên hệ phổ biến.",
+      "answerPage": 7,
+      "lesson": "nguyen-ly"
+    },
+    {
+      "n": 2,
+      "prompt": "Trong Tắt đèn của Ngô Tất Tố, chị Dậu chống lại cai lệ và người nhà lý trưởng khi họ định trói anh Dậu để thúc sưu. Xét về quan hệ xã hội, cảnh này làm nổi bật mâu thuẫn nào?",
+      "choices": [
+        "Mâu thuẫn giữa những người cùng đi thu sưu",
+        "Mâu thuẫn quyền lợi giữa các hộ nông dân",
+        "Mâu thuẫn giữa hai lối sống trong gia đình",
+        "Mâu thuẫn giữa người nông dân bị áp bức và thế lực thống trị ở nông thôn"
+      ],
+      "page": 1,
+      "correct": 3,
+      "why": "Hỏi sự đối lập nào được bộc lộ thì xét mâu thuẫn giai cấp. Sự phản kháng của chị Dậu là biểu hiện của mâu thuẫn ấy, không chỉ là xích mích cá nhân.",
+      "answerPage": 7,
+      "lesson": "giai-cap"
+    },
+    {
+      "n": 3,
+      "prompt": "An cho rằng thế giới vật chất tồn tại độc lập với ý thức. Bình cho rằng vật chất phụ thuộc vào ý thức. Hai bạn đang bất đồng trực tiếp về điều gì?",
+      "choices": [
+        "Mặt thứ nhất của vấn đề cơ bản của triết học",
+        "Mặt thứ hai của vấn đề cơ bản của triết học",
+        "Vai trò của thực tiễn trong kiểm nghiệm tri thức",
+        "Quan hệ giữa nhận thức cảm tính và lý tính"
+      ],
+      "page": 1,
+      "correct": 0,
+      "why": "Tranh luận về cái nào có trước, cái nào quyết định là mặt thứ nhất; tranh luận con người có thể nhận thức thế giới hay không là mặt thứ hai.",
+      "answerPage": 7,
+      "lesson": "van-de-co-ban"
+    },
+    {
+      "n": 4,
+      "prompt": "Hai nhóm dự báo khác nhau về khả năng giữ nhiệt của một vật liệu. Họ làm thí nghiệm trong cùng điều kiện để xác định dự báo nào phù hợp với kết quả đo. Thực tiễn giữ vai trò nào nổi bật nhất?",
+      "choices": [
+        "Cơ sở làm nảy sinh nhận thức",
+        "Động lực thúc đẩy nhận thức",
+        "Tiêu chuẩn kiểm tra chân lý",
+        "Mục đích của nhận thức"
+      ],
+      "page": 1,
+      "correct": 2,
+      "why": "Thí nghiệm cung cấp căn cứ để kiểm tra dự báo đúng hay sai trong những điều kiện đã xác định.",
+      "answerPage": 7,
+      "lesson": "thuc-tien"
+    },
+    {
+      "n": 5,
+      "prompt": "Một bộ điều khiển được cài đặt để bật quạt ngay khi nhiệt độ chạm 35 °C. Xét quá trình chuyển từ trạng thái tắt sang bật, mốc 35 °C được gọi là gì?",
+      "choices": [
+        "Độ",
+        "Điểm nút",
+        "Bước nhảy",
+        "Chất mới"
+      ],
+      "page": 1,
+      "correct": 1,
+      "why": "35 °C là điểm nút; việc quạt chuyển từ tắt sang bật mới là bước nhảy. Độ là giới hạn mà sự thay đổi về lượng chưa làm đổi chất đang xét.",
+      "answerPage": 7,
+      "lesson": "luong-chat"
+    },
+    {
+      "n": 6,
+      "prompt": "Hợp tác xã đưa dây chuyền sơ chế mới vào sử dụng. Cách phân công theo từng hộ không còn phù hợp, nên các thành viên tổ chức lao động chung theo công đoạn. Điều gì được minh họa trực tiếp?",
+      "choices": [
+        "Lực lượng sản xuất phát triển đặt ra yêu cầu điều chỉnh quan hệ sản xuất",
+        "Quan hệ sản xuất thay đổi làm xuất hiện công nghệ mới",
+        "Kiến trúc thượng tầng trực tiếp quyết định công cụ lao động",
+        "Thay máy móc nhưng không làm thay đổi cách tổ chức sản xuất"
+      ],
+      "page": 1,
+      "correct": 0,
+      "why": "Dây chuyền mới thuộc lực lượng sản xuất. Việc tổ chức lại lao động để đáp ứng yêu cầu của dây chuyền là điều chỉnh quan hệ sản xuất.",
+      "answerPage": 7,
+      "lesson": "quan-he-san-xuat"
+    },
+    {
+      "n": 7,
+      "prompt": "Thấy khu dân cư yên tĩnh vào một buổi sáng, một người kết luận khu này luôn yên tĩnh và bác bỏ việc khảo sát lưu lượng xe vào giờ cao điểm. Cách nhìn đó có hạn chế gì?",
+      "choices": [
+        "Vận dụng quan điểm lịch sử – cụ thể quá mức",
+        "Nhầm tiêu chuẩn của chân lý với mục đích của nhận thức",
+        "Vận dụng quan điểm phát triển quá mức",
+        "Mang tính siêu hình: cố định một trạng thái và bỏ qua những liên hệ có liên quan"
+      ],
+      "page": 1,
+      "correct": 3,
+      "why": "Sai lầm không phải ở việc quan sát một thời điểm, mà ở chỗ tuyệt đối hóa lát cắt ấy và bỏ qua điều kiện làm hiện tượng thay đổi.",
+      "answerPage": 7,
+      "lesson": "phuong-phap"
+    },
+    {
+      "n": 8,
+      "prompt": "Hai hôm sau khi thư viện tăng số ổ cắm, lượt mượn sách tăng. Tuần đó cũng là tuần sinh viên chuẩn bị thi. Muốn đánh giá ổ cắm có góp phần làm lượt mượn tăng hay không, nên làm gì?",
+      "choices": [
+        "Kết luận việc tăng ổ cắm là nguyên nhân vì xảy ra trước",
+        "Coi kỳ thi là nguyên nhân duy nhất vì diễn ra cùng tuần",
+        "So sánh các giai đoạn có nhu cầu ôn thi tương đương và xét thêm các yếu tố ảnh hưởng",
+        "Cộng lượt tăng qua nhiều tuần rồi quy toàn bộ mức tăng cho ổ cắm"
+      ],
+      "page": 2,
+      "correct": 2,
+      "why": "Xảy ra trước chưa đủ để trở thành nguyên nhân. Cần tách ảnh hưởng của nhu cầu ôn thi và những yếu tố khác để xem tác động của ổ cắm.",
+      "answerPage": 7,
+      "lesson": "nguyen-nhan"
+    },
+    {
+      "n": 9,
+      "prompt": "Từ dự báo ngập, nhóm kỹ thuật đề xuất mở thêm lối thoát nước. Nguy cơ ngập chỉ giảm sau khi phương án được thi công. Tình huống minh họa nhận định nào?",
+      "choices": [
+        "Ý thức tác động trở lại hiện thực vật chất thông qua hoạt động thực tiễn",
+        "Ý thức trực tiếp làm thay đổi hiện thực ngay khi kế hoạch được lập",
+        "Hoạt động thực tiễn chỉ có vai trò sau khi hiện thực đã thay đổi",
+        "Hiện thực vật chất chỉ tác động đến ý thức khi có công trình mới"
+      ],
+      "page": 2,
+      "correct": 0,
+      "why": "Dự báo và phương án định hướng hành động. Thi công là khâu thực tiễn biến phương án thành thay đổi vật chất.",
+      "answerPage": 7,
+      "lesson": "quan-he-vat-chat"
+    },
+    {
+      "n": 10,
+      "prompt": "Ở một cộng đồng, cơ hội học tập và việc làm của nam và nữ đã mở rộng, nhưng định kiến coi trọng con trai vẫn tồn tại trong một số gia đình. Điều này minh họa khả năng nào của ý thức xã hội?",
+      "choices": [
+        "Luôn đổi cùng nhịp với tồn tại xã hội",
+        "Có thể vượt trước tồn tại xã hội",
+        "Có thể thay thế tồn tại xã hội",
+        "Có thể lạc hậu so với tồn tại xã hội"
+      ],
+      "page": 2,
+      "correct": 3,
+      "why": "Điều kiện sống có thể thay đổi trước, còn tập quán và định kiến cũ tiếp tục tồn tại. Đây là một biểu hiện của tính độc lập tương đối của ý thức xã hội.",
+      "answerPage": 7,
+      "lesson": "ton-tai-xa-hoi"
+    },
+    {
+      "n": 11,
+      "prompt": "Khu đất đã được giao cho nhóm sinh viên và có nguồn nước, nhưng nhóm chưa trồng cây vì còn thiếu kinh phí. Xét việc hình thành vườn, nhận định nào đúng nhất?",
+      "choices": [
+        "Vườn đã là hiện thực vì đất đã được giao",
+        "Vườn là một khả năng có căn cứ, chưa thành hiện thực vì còn thiếu điều kiện",
+        "Vườn là mong muốn không có căn cứ khách quan",
+        "Vườn chắc chắn sẽ xuất hiện, dù có kinh phí hay không"
+      ],
+      "page": 2,
+      "correct": 1,
+      "why": "Đất và nguồn nước tạo căn cứ cho khả năng lập vườn; thiếu kinh phí khiến khả năng ấy chưa được hiện thực hóa.",
+      "answerPage": 7,
+      "lesson": "noi-dung"
+    },
+    {
+      "n": 12,
+      "prompt": "Một đội nghiên cứu từng phải quay lại bản thiết kế cũ để xử lý lỗi, rồi phát triển được mẫu mới ổn định và hiệu quả hơn. Nhận định nào phù hợp nhất với quan điểm phát triển?",
+      "choices": [
+        "Quay lui ở một giai đoạn chứng tỏ cả quá trình không phát triển",
+        "Thay đổi nào cũng là phát triển, kể cả khi kết quả không tốt hơn",
+        "Quá trình phát triển có thể quanh co, gồm cả bước lùi tạm thời",
+        "Phát triển chỉ là tăng số lần thử, không cần thay đổi về chất"
+      ],
+      "page": 2,
+      "correct": 2,
+      "why": "Bước lùi cục bộ không phủ nhận khuynh hướng đi lên của toàn quá trình. Phải xét cả quá trình và sự thay đổi của kết quả.",
+      "answerPage": 7,
+      "lesson": "nguyen-ly"
+    },
+    {
+      "n": 13,
+      "prompt": "Khi cùng lao động, con người cần gọi tên công cụ, phối hợp thao tác và truyền lại kinh nghiệm. Tình huống nhấn mạnh cặp yếu tố nào trong nguồn gốc xã hội của ý thức?",
+      "choices": [
+        "Bộ óc người và thế giới khách quan",
+        "Sự di truyền và cấu tạo giác quan",
+        "Cảm giác và tri giác của cá nhân",
+        "Lao động và ngôn ngữ"
+      ],
+      "page": 2,
+      "correct": 3,
+      "why": "Lao động tạo nhu cầu phối hợp; ngôn ngữ giúp giao tiếp và truyền kinh nghiệm. Đây là hai yếu tố thuộc nguồn gốc xã hội của ý thức.",
+      "answerPage": 7,
+      "lesson": "y-thuc"
+    },
+    {
+      "n": 14,
+      "prompt": "Một xưởng không đổi chủ sở hữu, thiết bị hay cách chia thu nhập, nhưng chuyển từ các đội tự sắp việc sang điều phối sản xuất tập trung. Mặt nào của quan hệ sản xuất thay đổi trực tiếp?",
+      "choices": [
+        "Quan hệ sở hữu tư liệu sản xuất",
+        "Quan hệ phân phối sản phẩm",
+        "Quan hệ tổ chức và quản lý sản xuất",
+        "Trình độ của công cụ lao động"
+      ],
+      "page": 2,
+      "correct": 2,
+      "why": "Thay đổi cách phân công và điều phối lao động thuộc mặt tổ chức, quản lý sản xuất, không phải sở hữu hay phân phối.",
+      "answerPage": 7,
+      "lesson": "quan-he-san-xuat"
+    },
+    {
+      "n": 15,
+      "prompt": "Để hoàn tất đồ án vận hành thử, nhóm phải xử lý xung đột giữa yêu cầu chịu lực và giới hạn khối lượng. Tranh cãi về màu vỏ chưa ảnh hưởng đến mốc này. Xét giai đoạn hiện tại, xung đột kỹ thuật là gì?",
+      "choices": [
+        "Mâu thuẫn chủ yếu",
+        "Mâu thuẫn thứ yếu",
+        "Mâu thuẫn đối kháng về lợi ích giai cấp",
+        "Mâu thuẫn bên ngoài hệ thống thiết kế"
+      ],
+      "page": 3,
+      "correct": 0,
+      "why": "Ở giai đoạn được xét, giải quyết xung đột chịu lực – khối lượng quyết định việc đồ án có thể chạy thử hay không.",
+      "answerPage": 7,
+      "lesson": "mau-thuan"
+    },
+    {
+      "n": 16,
+      "prompt": "Trong một khoa, ban đầu chỉ một phòng thí nghiệm dùng mã màu để nhận biết mẫu. Cách làm hiệu quả rồi được nhiều phòng khác áp dụng. Xét trong phạm vi khoa, đặc điểm ấy chuyển hóa thế nào?",
+      "choices": [
+        "Từ cái chung thành cái đơn nhất",
+        "Từ cái đơn nhất thành cái chung",
+        "Từ bản chất thành hiện tượng",
+        "Từ cái tất nhiên thành cái ngẫu nhiên"
+      ],
+      "page": 3,
+      "correct": 1,
+      "why": "Một đặc điểm ban đầu chỉ có ở một phòng đã trở thành đặc điểm lặp lại ở nhiều phòng trong phạm vi đang xét.",
+      "answerPage": 7,
+      "lesson": "cai-rieng"
+    },
+    {
+      "n": 17,
+      "prompt": "Hai nhóm có cùng số thành viên và thiết bị. Một nhóm đổi cách phân công và phối hợp, nhờ đó chuyển từ làm việc rời rạc sang một quy trình đồng bộ. Điều gì giải thích thay đổi về chất của cách vận hành?",
+      "choices": [
+        "Chỉ số lượng thành viên quyết định chất",
+        "Chỉ công cụ mới có thể làm thay đổi chất",
+        "Chất còn phụ thuộc vào cách các yếu tố liên kết với nhau",
+        "Chất thay đổi chủ yếu do tên gọi của nhóm"
+      ],
+      "page": 3,
+      "correct": 2,
+      "why": "Không cần tăng số người hay thêm thiết bị: đổi phương thức liên kết và phối hợp giữa các yếu tố cũng có thể làm đổi chất.",
+      "answerPage": 7,
+      "lesson": "luong-chat"
+    },
+    {
+      "n": 18,
+      "prompt": "Sự xuất hiện của nhiều hình thức kinh doanh số làm nảy sinh các quan hệ kinh tế mới. Nhà nước xây dựng quy định pháp lý tương ứng để điều chỉnh chúng. Xét chiều tác động trong tình huống, nhận định nào phù hợp?",
+      "choices": [
+        "Kiến trúc thượng tầng sinh ra các quan hệ kinh tế mới",
+        "Lực lượng sản xuất trực tiếp thay thế hệ thống pháp luật",
+        "Quy định pháp lý là bộ phận của cơ sở hạ tầng kinh tế",
+        "Biến đổi trong cơ sở kinh tế đặt ra yêu cầu điều chỉnh kiến trúc thượng tầng"
+      ],
+      "page": 3,
+      "correct": 3,
+      "why": "Các quan hệ kinh tế mới đòi hỏi quy định tương ứng. Pháp luật thuộc kiến trúc thượng tầng, không phải bản thân cơ sở kinh tế.",
+      "answerPage": 7,
+      "lesson": "co-so-ha-tang"
+    },
+    {
+      "n": 19,
+      "prompt": "Sinh viên ghi các số đo của động cơ, rồi từ nhiều lần đo xây dựng mô hình giải thích quan hệ giữa tải và nhiệt độ. Xét riêng bước xây dựng mô hình, hoạt động nào nổi bật?",
+      "choices": [
+        "Tri giác trực tiếp hiện tượng",
+        "Nhận thức lý tính",
+        "Kiểm nghiệm mô hình bằng thực tiễn",
+        "Ghi nhận cảm tính mà chưa khái quát"
+      ],
+      "page": 3,
+      "correct": 1,
+      "why": "Xây dựng mô hình từ các số đo đòi hỏi khái quát và suy luận. Kiểm nghiệm mô hình là một bước khác.",
+      "answerPage": 7,
+      "lesson": "nhan-thuc"
+    },
+    {
+      "n": 20,
+      "prompt": "Thư viện chuyển từ tra cứu bằng thẻ giấy sang tra cứu số do yêu cầu tìm kiếm mới, nhưng vẫn giữ và cải tiến hệ thống phân loại hữu ích. Chi tiết nào thể hiện rõ tính kế thừa của phủ định biện chứng?",
+      "choices": [
+        "Bỏ cách tra cứu cũ nhưng giữ và cải tiến phần phân loại còn phù hợp",
+        "Giữ nguyên cơ chế tra cứu vì đã quen sử dụng",
+        "Xóa toàn bộ hệ thống phân loại để bắt đầu lại",
+        "Đổi tên dịch vụ nhưng không thay cách tra cứu"
+      ],
+      "page": 3,
+      "correct": 0,
+      "why": "Kế thừa là chọn lọc và cải biến cái còn giá trị trong cái cũ, không phải giữ nguyên hoặc xóa bỏ sạch trơn.",
+      "answerPage": 7,
+      "lesson": "phu-dinh"
+    },
+    {
+      "n": 21,
+      "prompt": "Trong điều kiện thí nghiệm đã xác định, mẫu thử co lại khi nhiệt độ giảm. Lần đo cụ thể lại diễn ra đúng lúc chuông trường reo. Xét mối liên hệ với quá trình co lại, sự trùng thời điểm với tiếng chuông là gì?",
+      "choices": [
+        "Tất nhiên",
+        "Bản chất",
+        "Nguyên nhân trực tiếp",
+        "Ngẫu nhiên"
+      ],
+      "page": 3,
+      "correct": 3,
+      "why": "Tiếng chuông có nguyên nhân riêng, nhưng việc nó xảy ra đúng lúc mẫu co lại không do mối liên hệ đang xét quy định.",
+      "answerPage": 8,
+      "lesson": "nguyen-nhan"
+    },
+    {
+      "n": 22,
+      "prompt": "Một lịch tưới đã hiệu quả ở vùng đất thịt vào mùa khô. Trước khi áp dụng ở vùng đất cát vào mùa mưa, nhóm khảo sát lại độ thoát nước và lượng mưa. Nhóm ưu tiên quan điểm nào?",
+      "choices": [
+        "Quan điểm phát triển: chỉ dự báo khuynh hướng dài hạn",
+        "Quan điểm lịch sử – cụ thể: đánh giá phương án trong điều kiện không gian, thời gian xác định",
+        "Quan điểm toàn diện: giữ nguyên vai trò của từng yếu tố ở cả hai vùng",
+        "Quan điểm thực tiễn: dùng kết quả ở nơi cũ để kết luận cho nơi mới"
+      ],
+      "page": 4,
+      "correct": 1,
+      "why": "Từ khóa là điều kiện áp dụng đã đổi theo địa điểm và mùa. Hiệu quả trong hoàn cảnh này không tự động chuyển sang hoàn cảnh khác.",
+      "answerPage": 8,
+      "lesson": "nguyen-ly"
+    },
+    {
+      "n": 23,
+      "prompt": "Một người thừa nhận hiện thực khách quan tồn tại, nhưng khẳng định con người về nguyên tắc không thể biết được nó như nó vốn có. Nhận định sau trả lời mặt nào của vấn đề cơ bản của triết học?",
+      "choices": [
+        "Mặt thứ nhất: quan hệ có trước, có sau",
+        "Mặt thứ nhất: nguồn gốc xã hội của ý thức",
+        "Mặt thứ hai: khả năng nhận thức thế giới",
+        "Mặt thứ hai: vai trò của thực tiễn trong sản xuất"
+      ],
+      "page": 4,
+      "correct": 2,
+      "why": "Khẳng định không thể biết hiện thực là lập trường bất khả tri đối với mặt thứ hai, dù người đó thừa nhận hiện thực tồn tại.",
+      "answerPage": 8,
+      "lesson": "van-de-co-ban"
+    },
+    {
+      "n": 24,
+      "prompt": "Hai lớp thực hiện cùng hệ thống bài tập, đọc tài liệu và phản hồi. Một lớp sắp xếp các hoạt động theo chủ đề, lớp kia theo dự án. Xét riêng cách tổ chức các hoạt động, cái gì thay đổi trực tiếp?",
+      "choices": [
+        "Hình thức",
+        "Nội dung",
+        "Bản chất",
+        "Khả năng"
+      ],
+      "page": 4,
+      "correct": 0,
+      "why": "Các hoạt động được giữ nguyên trong giả thiết; cách sắp xếp, liên kết chúng thay đổi. Đó là thay đổi hình thức đang xét.",
+      "answerPage": 8,
+      "lesson": "noi-dung"
+    },
+    {
+      "n": 25,
+      "prompt": "Các hộ sản xuất liên tục bị hao hụt sau thu hoạch. Nhu cầu giảm hao hụt khiến nhóm sinh viên đặt ra một đề tài nghiên cứu mới. Xét riêng việc nhu cầu thực tế thúc đẩy đặt đề tài, thực tiễn giữ vai trò gì?",
+      "choices": [
+        "Mục đích của nhận thức",
+        "Động lực của nhận thức",
+        "Tiêu chuẩn kiểm tra chân lý",
+        "Kết quả cuối cùng của nhận thức"
+      ],
+      "page": 4,
+      "correct": 1,
+      "why": "Vấn đề phát sinh từ sản xuất thúc đẩy nhóm tìm tri thức mới. Đề chưa nói tới bước kiểm nghiệm giải pháp.",
+      "answerPage": 8,
+      "lesson": "thuc-tien"
+    },
+    {
+      "n": 26,
+      "prompt": "Hai người có thu nhập tháng này tương đương. Một người sở hữu xưởng và thuê lao động, người kia không sở hữu xưởng và làm công ăn lương. Dữ kiện nào quan trọng nhất để không đồng nhất địa vị giai cấp của họ?",
+      "choices": [
+        "Mức thu nhập bằng nhau trong tháng đó",
+        "Hai người làm việc ở cùng địa điểm",
+        "Số giờ làm của mỗi người",
+        "Quan hệ khác nhau của họ với tư liệu sản xuất"
+      ],
+      "page": 4,
+      "correct": 3,
+      "why": "Thu nhập bằng nhau tại một thời điểm không xóa khác biệt về quan hệ sở hữu. Địa vị giai cấp phải được xét trong hệ thống sản xuất.",
+      "answerPage": 8,
+      "lesson": "giai-cap"
+    },
+    {
+      "n": 27,
+      "prompt": "Một phong trào địa phương thành công nhờ đông đảo người dân tham gia tổ chức, đóng góp và thực hiện. Người khởi xướng có công định hướng nhưng không thể thay thế sự tham gia đó. Nhận định nào phù hợp nhất?",
+      "choices": [
+        "Quần chúng giữ vai trò quyết định, còn cá nhân có thể tổ chức và thúc đẩy phong trào",
+        "Quần chúng chỉ thực hiện, còn cá nhân là chủ thể duy nhất làm nên kết quả",
+        "Vai trò của quần chúng khiến sự tổ chức và lãnh đạo không còn ý nghĩa",
+        "Sự thành công của phong trào chỉ là kết quả của hoàn cảnh khách quan"
+      ],
+      "page": 4,
+      "correct": 0,
+      "why": "Thừa nhận vai trò quyết định của quần chúng không phủ nhận đóng góp của cá nhân trong định hướng và tổ chức.",
+      "answerPage": 8,
+      "lesson": "ca-nhan"
+    },
+    {
+      "n": 28,
+      "prompt": "Ở hai cơ sở, nơi thì đơn hàng thường giao trễ, nơi thì phải làm lại nhiều. Kiểm tra cho thấy cả hai đều không có bước xác nhận thông số trước sản xuất. Xét cái bên trong được bộc lộ qua các dấu hiệu khác nhau, nên dùng cặp phạm trù nào?",
+      "choices": [
+        "Cái chung và cái riêng",
+        "Nội dung và hình thức",
+        "Bản chất và hiện tượng",
+        "Khả năng và hiện thực"
+      ],
+      "page": 4,
+      "correct": 2,
+      "why": "Giao trễ và làm lại là những biểu hiện bề ngoài khác nhau của một thiếu sót bên trong quy trình.",
+      "answerPage": 8,
+      "lesson": "noi-dung"
+    },
+    {
+      "n": 29,
+      "prompt": "Một xưởng vẫn dùng máy cũ nhưng đổi cách phân phối thu nhập theo đóng góp. Người lao động chủ động cải tiến thao tác, năng suất tăng. Tình huống thể hiện rõ nhất chiều tác động nào?",
+      "choices": [
+        "Lực lượng sản xuất đổi trước, buộc cách phân phối đổi theo",
+        "Nhà nước thay đổi quy định, làm tăng năng suất",
+        "Công cụ lao động mới làm thay đổi phương thức quản lý",
+        "Quan hệ sản xuất tác động trở lại lực lượng sản xuất"
+      ],
+      "page": 5,
+      "correct": 3,
+      "why": "Cách phân phối thuộc quan hệ sản xuất. Nó tác động đến động lực người lao động và việc phát huy năng lực sản xuất.",
+      "answerPage": 8,
+      "lesson": "quan-he-san-xuat"
+    },
+    {
+      "n": 30,
+      "prompt": "Để giảm ùn tắc, nhóm lập kế hoạch dựa trên số liệu lưu lượng và giới hạn mặt đường, đồng thời thử điều chỉnh giờ và tuyến đi. Cách làm phối hợp hai yêu cầu phương pháp luận nào?",
+      "choices": [
+        "Tôn trọng khách quan và phát huy tính năng động chủ quan",
+        "Chỉ tuân theo hiện trạng, không can thiệp",
+        "Lấy ý chí làm căn cứ và dùng số liệu để minh họa",
+        "Tách nghiên cứu điều kiện khỏi việc đề xuất giải pháp"
+      ],
+      "page": 5,
+      "correct": 0,
+      "why": "Dữ liệu và giới hạn hạ tầng là căn cứ khách quan. Chủ động thử và điều chỉnh giải pháp là phát huy vai trò chủ quan.",
+      "answerPage": 8,
+      "lesson": "quan-he-vat-chat"
+    },
+    {
+      "n": 31,
+      "prompt": "Một mô hình mới chỉ cho kết quả tốt trong vài buổi thử. Có người muốn áp dụng ngay toàn trường, người khác muốn giữ cách cũ dù sau này đã đủ bằng chứng. Phương án nào tránh cả nóng vội lẫn bảo thủ?",
+      "choices": [
+        "Áp dụng ngay vì kết quả thử ban đầu khả quan",
+        "Tiếp tục thử nghiệm nhưng giữ cách cũ dù mô hình đã đạt chuẩn",
+        "Tích lũy kết quả, chuẩn bị điều kiện và mở rộng khi đạt tiêu chí đặt ra",
+        "Ấn định ngày áp dụng rồi giữ nguyên mốc đó dù chưa đủ điều kiện"
+      ],
+      "page": 5,
+      "correct": 2,
+      "why": "Chủ động tích lũy điều kiện cho bước nhảy, nhưng cần thực hiện thay đổi khi đủ điều kiện, không cố giữ chất cũ.",
+      "answerPage": 8,
+      "lesson": "luong-chat"
+    },
+    {
+      "n": 32,
+      "prompt": "Khi phân tích tỷ lệ bỏ học, sinh viên dùng quan điểm toàn diện để chọn yếu tố cần khảo sát và cách đánh giá chúng. Triết học đang thực hiện chức năng nào nổi bật nhất?",
+      "choices": [
+        "Thế giới quan, vì xác lập quan niệm chung về toàn bộ thế giới",
+        "Phương pháp luận, vì định hướng cách nghiên cứu vấn đề",
+        "Thay thế khoa học chuyên ngành, vì tự cho kết quả khảo sát",
+        "Dự báo, vì quyết định trước kết quả mà không cần dữ liệu"
+      ],
+      "page": 5,
+      "correct": 1,
+      "why": "Ở đây triết học định hướng cách đặt vấn đề, lựa chọn yếu tố và tiến hành nghiên cứu, nên chức năng nổi bật là phương pháp luận.",
+      "answerPage": 8,
+      "lesson": "chuc-nang"
+    },
+    {
+      "n": 33,
+      "prompt": "Thay đổi X chỉ điều chỉnh một số chính sách trong trật tự xã hội cũ. Thay đổi Y thay thế căn bản trật tự xã hội cũ bằng trật tự mới tiến bộ hơn. Điều gì phân biệt Y với X?",
+      "choices": [
+        "Tính chất biến đổi căn bản của trật tự xã hội",
+        "Việc một chính sách có được sửa đổi hay không",
+        "Mức độ chú ý của người dân tại thời điểm sự kiện",
+        "Số lượng văn bản được ban hành sau thay đổi"
+      ],
+      "page": 5,
+      "correct": 0,
+      "why": "Điểm phân biệt cách mạng xã hội với cải cách là tính chất và chiều sâu biến đổi, không phải số chính sách hay văn bản.",
+      "answerPage": 8,
+      "lesson": "cach-mang"
+    },
+    {
+      "n": 34,
+      "prompt": "Ở một khu dân cư, kiểu việc làm và điều kiện nhà ở thay đổi. Sau đó nhiều người thay đổi quan niệm về việc sống chung nhiều thế hệ. Nhận định nào phù hợp với chiều tác động được mô tả?",
+      "choices": [
+        "Quan niệm có trước và trực tiếp sinh ra điều kiện nhà ở",
+        "Thay đổi quan niệm không liên quan tới sinh hoạt vật chất",
+        "Tồn tại xã hội biến đổi tác động đến ý thức xã hội",
+        "Điều kiện nhà ở là một hình thái ý thức xã hội"
+      ],
+      "page": 5,
+      "correct": 2,
+      "why": "Việc làm và nhà ở là điều kiện sinh hoạt vật chất. Thay đổi các điều kiện ấy có thể làm thay đổi quan niệm xã hội.",
+      "answerPage": 8,
+      "lesson": "ton-tai-xa-hoi"
+    },
+    {
+      "n": 35,
+      "prompt": "Trong một hệ thống bán hàng, bộ phận kinh doanh cần đủ hàng để giao nhanh, còn bộ phận tài chính muốn giảm hàng tồn để tránh đọng vốn. Hai yêu cầu cùng cần thiết nhưng kéo mức tồn kho theo hai hướng. Quan hệ nào được minh họa?",
+      "choices": [
+        "Hai yêu cầu chỉ khác nhau, không tác động tới nhau",
+        "Hai mặt đối lập vừa thống nhất vừa đấu tranh",
+        "Hai yêu cầu đều là nguyên nhân bên ngoài doanh nghiệp",
+        "Hai mặt đã triệt tiêu nhau nên không còn mâu thuẫn"
+      ],
+      "page": 6,
+      "correct": 1,
+      "why": "Hai yêu cầu cùng thuộc một hệ thống và cùng góp phần duy trì nó, nhưng đối lập về xu hướng tác động lên mức tồn kho.",
+      "answerPage": 8,
+      "lesson": "mau-thuan"
+    },
+    {
+      "n": 36,
+      "prompt": "Trong câu “Các cộng đồng như dân tộc Chăm cùng góp phần tạo nên sự đa dạng của dân tộc Việt Nam”, từ “dân tộc” được dùng theo hai nghĩa nào, theo thứ tự?",
+      "choices": [
+        "Quốc gia – dân tộc; tộc người",
+        "Tộc người; tộc người",
+        "Quốc gia – dân tộc; quốc gia – dân tộc",
+        "Tộc người; quốc gia – dân tộc"
+      ],
+      "page": 6,
+      "correct": 3,
+      "why": "Dân tộc Chăm chỉ một cộng đồng tộc người; dân tộc Việt Nam trong câu chỉ cộng đồng quốc gia gồm nhiều tộc người.",
+      "answerPage": 8,
+      "lesson": "dan-toc"
+    },
+    {
+      "n": 37,
+      "prompt": "Trong một dự án cộng đồng, sinh viên dần thay đổi thói quen và cách ứng xử qua việc nhận trách nhiệm, làm việc nhóm và tiếp xúc với nhiều người. Tình huống minh họa nhận định nào?",
+      "choices": [
+        "Các quan hệ xã hội tham gia hình thành phẩm chất con người; điều đó không phủ nhận mặt sinh học",
+        "Phẩm chất xã hội được quyết định sẵn bởi đặc điểm sinh học",
+        "Các quan hệ xã hội chỉ bộc lộ phẩm chất sẵn có, không góp phần hình thành chúng",
+        "Cá nhân chỉ chịu tác động thụ động, không góp phần thay đổi quan hệ xã hội"
+      ],
+      "page": 6,
+      "correct": 0,
+      "why": "Trách nhiệm và cách ứng xử được hình thành, phát triển trong các quan hệ xã hội cụ thể. Không vì thế mà phủ nhận mặt sinh học.",
+      "answerPage": 8,
+      "lesson": "con-nguoi"
+    },
+    {
+      "n": 38,
+      "prompt": "Nhà nước tổ chức cung cấp nước sạch và phòng chống lũ cho cộng đồng. Nếu phân biệt nhiệm vụ quản lý công việc chung với nhiệm vụ duy trì sự thống trị giai cấp, chức năng nào được thể hiện trực tiếp?",
+      "choices": [
+        "Chức năng đối ngoại",
+        "Chức năng thống trị chính trị",
+        "Chức năng xã hội",
+        "Chức năng bảo vệ biên giới"
+      ],
+      "page": 6,
+      "correct": 2,
+      "why": "Theo tiêu chí phân loại trong đề, cung cấp dịch vụ thiết yếu và phòng chống thiên tai là quản lý công việc chung, thuộc chức năng xã hội.",
+      "answerPage": 8,
+      "lesson": "nha-nuoc"
+    },
+    {
+      "n": 39,
+      "prompt": "Khi lập sơ đồ xã hội, một bạn xếp đường sá và cảng biển vào “cơ sở hạ tầng” theo nghĩa triết học. Nếu sửa lại theo chủ nghĩa duy vật lịch sử, bạn nên thay chúng bằng gì?",
+      "choices": [
+        "Toàn bộ công trình kỹ thuật phục vụ lưu thông",
+        "Toàn bộ thiết chế chính trị và pháp luật",
+        "Toàn bộ máy móc và kỹ năng sản xuất",
+        "Toàn bộ các quan hệ sản xuất hợp thành cơ cấu kinh tế của xã hội"
+      ],
+      "page": 6,
+      "correct": 3,
+      "why": "Cơ sở hạ tầng ở đây là cơ cấu kinh tế do các quan hệ sản xuất hợp thành, không phải mạng lưới công trình kỹ thuật.",
+      "answerPage": 8,
+      "lesson": "co-so-ha-tang"
+    },
+    {
+      "n": 40,
+      "prompt": "Quan niệm giảm đồ nhựa dùng một lần được cộng đồng hưởng ứng. Các hộ đổi thói quen mua sắm, cửa hàng triển khai bao bì dùng lại và lượng rác giảm. Điều gì được minh họa rõ nhất?",
+      "choices": [
+        "Tồn tại xã hội thay đổi trước, rồi quan niệm giảm rác mới xuất hiện",
+        "Ý thức xã hội có thể tác động trở lại đời sống vật chất thông qua hoạt động của con người",
+        "Ý thức xã hội chỉ phản ánh thói quen, không tham gia làm thay đổi chúng",
+        "Ý thức tự làm giảm lượng rác mà không cần thay đổi hành vi"
+      ],
+      "page": 6,
+      "correct": 1,
+      "why": "Quan niệm tác động trở lại đời sống vật chất nhờ chuyển thành hành động của người dân và cửa hàng, không phải tự nó làm giảm rác.",
+      "answerPage": 8,
+      "lesson": "ton-tai-xa-hoi"
+    }
+  ]
+}

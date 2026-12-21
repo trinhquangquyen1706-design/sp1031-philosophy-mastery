@@ -3,14 +3,16 @@ import {useState} from 'react'
 import bank from './practice-bank.json'
 import {chapters} from './data'
 import {exam} from './exam'
+import ImportedExam from './ImportedExam'
 
 type Attempt = {answers: Record<number,number>; done:boolean}
 const empty = ():Attempt=>({answers:{},done:false})
 const label=(i:number,text:string)=>'ABCD'[i]+'. '+text
 
 export default function Practice({arg}:{arg?:string}){
+  if(arg==='pdf40')return <ImportedExam/>
   const set=Number(arg)
-  if(![1,2,3].includes(set))return <><h1>Luyện trắc nghiệm</h1><p>Chọn một bộ. Mỗi câu có một đáp án đúng; bạn có thể đổi lựa chọn trước khi nộp.</p>{chapters.map((c,i)=><article className="panel" key={c}><small>30 câu · Thang điểm 10</small><h2>Bộ {i+1}: {c}</h2><a className="cta" href={'#practice/'+(i+1)}>Vào bộ {i+1} →</a></article>)}</>
+  if(![1,2,3].includes(set))return <><h1>Luyện trắc nghiệm</h1><p>Chọn một bộ. Mỗi câu có một đáp án đúng; bạn có thể đổi lựa chọn trước khi nộp.</p><article className="panel"><small>40 câu · Ba chương · 45 phút gợi ý</small><h2>Đề luyện 40 câu vận dụng</h2><p>Nhập từ PDF bạn cung cấp, kèm đầy đủ đáp án và giải thích từng câu.</p><div className="tabs"><a className="cta" href="#practice/pdf40">Mở đề 40 câu →</a><a href="./exams/De_luyen_Triet_hoc_Mac_Lenin_40_cau.pdf" download>Tải PDF kèm đáp án</a></div></article>{chapters.map((c,i)=><article className="panel" key={c}><small>30 câu · Thang điểm 10</small><h2>Bộ {i+1}: {c}</h2><a className="cta" href={'#practice/'+(i+1)}>Vào bộ {i+1} →</a></article>)}</>
   return <Paper key={set} set={set}/>
 }
 function Paper({set}:{set:number}){

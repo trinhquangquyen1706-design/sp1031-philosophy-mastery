@@ -4,6 +4,7 @@ evidence/
 .vercel/
 .env*
 *.pdf
+!public/exams/De_luyen_Triet_hoc_Mac_Lenin_40_cau.pdf
 *.pptx
 *.zip
 .vercel

@@ -26,11 +26,11 @@ try{
   if(set===2)await p.getByRole('button',{name:'Xác nhận nộp'}).click()
   const count=[0,30,28,0][set]
   assert.ok((await p.getByLabel('Kết quả').innerText()).includes(count+'/30 câu đúng'))
-  assert.equal(await p.locator('main article').count(),30-count)
+  assert.equal(await p.locator('main article').count(),30)
   if(set===2)assert.ok((await p.locator('main article').last().innerText()).includes('Chưa trả lời'))
   for(const a of await p.locator('main article').all()){
     assert.ok((await a.innerText()).includes('Đáp án đúng:'))
-    assert.ok((await a.locator('p').last().innerText()).length>35)
+    assert.ok((await a.locator('p').nth(2).innerText()).length>35)
   }
   await p.reload()
   await p.getByRole('button',{name:'Làm lại bộ này'}).click()
