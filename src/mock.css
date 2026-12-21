@@ -1,0 +1,18 @@
+.mock{max-width:880px;margin:auto;overflow-wrap:anywhere;padding-bottom:80px}
+.mock .mockBar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:12px 0}
+.mockBar h2,.mockBar label{margin:0}
+.mock .cta{padding:11px 20px;margin:0}
+.mockList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr));gap:8px}
+.mock .mockList label,.mock .mockOption{display:flex;align-items:center;text-align:left;gap:10px;border:1px solid var(--border);border-radius:10px;padding:12px;margin:0;cursor:pointer;font-size:14px}
+.mockList small{margin-left:auto}
+.mock .mockList input{width:17px;height:17px;flex:none;accent-color:var(--green);margin:0}
+.mock .mockOption{width:100%;margin:8px 0;align-items:baseline;font-size:16px;white-space:normal}
+.mock .mockOption[aria-pressed=true],.mockList label:has(:checked),.mockGrid button.answered{background:var(--pale);color:var(--green);border-color:var(--green)}
+.mock button:disabled{opacity:.5;cursor:not-allowed}
+.mock .mockClock{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--border)}
+.mockClock strong{font-size:24px;font-variant-numeric:tabular-nums}
+.mockGrid{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;padding:4px}
+.mockGrid button{border-radius:9px;padding:9px 0}
+.mockGrid button[aria-current]{outline:2px solid var(--fg);outline-offset:1px}
+.mockReview strong{color:var(--green)}
+@media(max-width:600px){.mockGrid{grid-template-columns:repeat(5,1fr)}.mock .mockBar{gap:6px;font-size:13px}.mock .mockBar button{padding:9px}.mockClock strong{font-size:20px}}
