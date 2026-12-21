@@ -1,0 +1,16 @@
+.bank261{max-width:1050px;margin:auto}
+.bank261 .tabs button.on{background:#28513e;color:#fff}
+.bankFields{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:15px}
+.bankFields label,.bankFields select,.bankFields input{min-width:0;width:100%}
+.bankTop{scroll-margin-top:16px;margin:20px 0}
+.bankPager{display:flex;align-items:center;gap:10px;margin:14px 0;flex-wrap:wrap}
+.bankPager button:disabled{opacity:.5;cursor:default}
+.bankQuestion h3{line-height:1.5;letter-spacing:-.025em}
+.bankTags{font-size:12px;color:var(--green);margin-bottom:14px}
+.bankOption{display:flex;width:100%;text-align:left;gap:10px;margin:8px 0;line-height:1.6}
+.bankOption:disabled{opacity:1;cursor:default;color:var(--fg)}
+.bankOption.good,.bankOption:not(:disabled):hover{background:var(--pale);border-color:var(--green)}
+.bankOption.bad{background:var(--warm);border-color:#ba805f}
+.bankAnswer{padding:12px 0;line-height:1.65}
+.bankAnswer p{margin:4px 0}
+@media(max-width:650px){.bankFields{grid-template-columns:1fr;gap:0}.bankPager{gap:5px;font-size:12px}.bankPager>*{padding:8px}.bank261 .tabs button{font-size:12px;padding:8px 10px}.bankOption{padding:10px;font-size:14px}}

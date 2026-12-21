@@ -3,6 +3,7 @@ import {useState} from 'react'
 import bank from './practice-bank.json'
 import {chapters} from './data'
 import {exam} from './exam'
+import ChapterBank from './ChapterBank'
 import ImportedExam from './ImportedExam'
 
 type Attempt = {answers: Record<number,number>; done:boolean}
@@ -10,9 +11,11 @@ const empty = ():Attempt=>({answers:{},done:false})
 const label=(i:number,text:string)=>'ABCD'[i]+'. '+text
 
 export default function Practice({arg}:{arg?:string}){
+  if(arg==='bank261')return <ChapterBank/>
   if(arg==='theory40'||arg==='pdf40')return <ImportedExam key={arg} isTheory={arg==='theory40'}/>
   const set=Number(arg)
   if(![1,2,3].includes(set))return <><h1>Luyện trắc nghiệm</h1><p>Chọn một bộ. Mỗi câu có một đáp án đúng; bạn có thể đổi lựa chọn trước khi nộp.</p>
+    <article className="panel"><small>Ba chương · 12 chủ đề</small><h2>Kho câu hỏi theo chương</h2><p>Lọc theo bài kiểm tra LMS, Quiz C1–C3, chữ đỏ trên slide hoặc câu cô nhấn mạnh. Chọn đáp án để kiểm tra ngay.</p><a className="cta" href="#practice/bank261">Luyện theo chương →</a></article>
     <article className="panel"><small>40 câu · Lý thuyết</small><h2>Đề 40 câu lý thuyết</h2><p>Ôn các trường phái triết học, phép biện chứng và lý luận nhận thức. Làm bài để tự chấm điểm hoặc xem giải thích từng câu.</p><a className="cta" href="#practice/theory40">Làm đề lý thuyết →</a></article>
     <article className="panel"><small>40 câu · Ba chương · 45 phút gợi ý</small><h2>Đề luyện 40 câu vận dụng</h2><p>Nhập từ PDF bạn cung cấp, kèm đầy đủ đáp án và giải thích từng câu.</p><div className="tabs"><a className="cta" href="#practice/pdf40">Mở đề 40 câu →</a><a href="./exams/De_luyen_Triet_hoc_Mac_Lenin_40_cau.pdf" download>Tải PDF kèm đáp án</a></div></article>{chapters.map((c,i)=><article className="panel" key={c}><small>30 câu · Thang điểm 10</small><h2>Bộ {i+1}: {c}</h2><a className="cta" href={'#practice/'+(i+1)}>Vào bộ {i+1} →</a></article>)}</>
   return <Paper key={set} set={set}/>
