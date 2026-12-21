@@ -8,14 +8,15 @@ import rows from './lessons.tsv?raw'
 import extra from './additional.tsv?raw'
 import {lessons} from './data'
 import {correctTraps} from './supplement'
+import {gradable,mockTitles,where} from './archiveData'
 import notes from './mockNotes.json'
 
 export const sources: Record<string,string> = {
   lms:'Bài kiểm tra LMS', qz:'Quiz C1–C3', red:'Chữ đỏ trên slide', cnm:'Cô nhấn mạnh',
   other:'HK261 · Câu còn lại', bank:'Ba bộ trắc nghiệm SP1031', theory:'Đề 40 câu lý thuyết',
-  applied:'Đề 40 câu vận dụng', cases:'Thực hành HK261', trap:'Bẫy đề thi · Đúng/Sai'
+  applied:'Đề 40 câu vận dụng', cases:'Thực hành HK261', trap:'Bẫy đề thi · Đúng/Sai',...mockTitles
 }
-export type Question={id:string,ch:number,tags:string[],q:string,o:string[],a:number,e:string}
+export type Question={id:string,ch:number,tags:string[],q:string,o:string[],a:number,e:string,ref?:string}
 const caseChapters=(rows.trim()+'\n'+extra.trim()).split(/\r?\n/).map(row=>Number(row.split('|')[1]))
 const explanations:Record<string,string>=notes
 export const questions:Question[]=[
@@ -37,7 +38,8 @@ export const questions:Question[]=[
   ...lessons.map(l=>{
     const t=correctTraps[l.id]
     return {id:'trap-'+l.id,ch:l.c,tags:['trap'],q:t?.[0]||l.trap,o:['Đúng','Sai'],a:t?0:1,e:t?.[2]||l.fix}
-  })
+  }),
+  ...gradable.map(x=>({id:x.id,ch:x.ch,tags:[x.t],q:x.q,o:x.o,a:x.a,e:x.e,ref:where(x)}))
 ]
 export const byId=new Map(questions.map(q=>[q.id,q]))
 export const chapters=[1,2,3]

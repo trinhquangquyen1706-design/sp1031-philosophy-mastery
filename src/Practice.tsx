@@ -15,6 +15,7 @@ export default function Practice({arg}:{arg?:string}){
   if(arg==='theory40'||arg==='pdf40')return <ImportedExam key={arg} isTheory={arg==='theory40'}/>
   const set=Number(arg)
   if(![1,2,3].includes(set))return <><h1>Luyện trắc nghiệm</h1><p>Chọn một bộ. Mỗi câu có một đáp án đúng; bạn có thể đổi lựa chọn trước khi nộp.</p>
+    <article className="panel"><small>Đề thi · Ngân hàng · Tự ôn</small><h2>Kho đề & ngân hàng</h2><p>Chọn học kỳ, nguồn và chương. Luyện từng câu, xem đáp án hoặc tạo đề thi thử.</p><a className="cta" href="#practice/library">Mở kho đề →</a></article>
     <article className="panel"><small>40 câu · Có bấm giờ</small><h2>Thi thử ngẫu nhiên</h2><p>Tự chọn chương và nguồn hoặc thi thử đủ ba chương. Xem lời giải sau khi nộp bài.</p><a className="cta" href="#mock">Tạo đề thi thử →</a></article>
     <article className="panel"><small>Ba chương · 12 chủ đề</small><h2>Kho câu hỏi theo chương</h2><p>Lọc theo bài kiểm tra LMS, Quiz C1–C3, chữ đỏ trên slide hoặc câu cô nhấn mạnh. Chọn đáp án để kiểm tra ngay.</p><a className="cta" href="#practice/bank261">Luyện theo chương →</a></article>
     <article className="panel"><small>40 câu · Lý thuyết</small><h2>Đề 40 câu lý thuyết</h2><p>Ôn các trường phái triết học, phép biện chứng và lý luận nhận thức. Làm bài để tự chấm điểm hoặc xem giải thích từng câu.</p><a className="cta" href="#practice/theory40">Làm đề lý thuyết →</a></article>

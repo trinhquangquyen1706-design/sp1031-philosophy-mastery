@@ -1,0 +1,11 @@
+.library{max-width:880px;margin:auto;padding-bottom:80px;overflow-wrap:anywhere}
+.library .libRow{display:flex;gap:20px;align-items:center;justify-content:space-between;padding:18px 0;color:var(--fg)}
+.libRow+.libRow{border-top:1px solid var(--border)}
+.libRow small{display:block;margin-top:5px;color:var(--muted);font-size:14px;line-height:1.6}
+.libRow strong{white-space:nowrap;color:var(--green);font-size:14px}
+.library a:hover{text-decoration:underline}
+.library .libQ button:disabled{opacity:1;cursor:default}
+.library .libQ button[aria-pressed=true]{background:var(--warm);border-color:var(--muted);color:var(--fg)}
+.libAns{padding:14px;background:var(--pale);border-radius:10px;color:var(--green);margin-top:14px}
+.sourcePage{display:block;width:100%;margin-top:14px;cursor:zoom-in}
+@media(max-width:600px){.library .libRow{display:grid;gap:6px}.library h1{font-size:28px}}

@@ -16,11 +16,11 @@ function toggle<T>(arr:T[],val:T){
 }
 const clock=(s:number)=>[Math.floor(s/60),s%60].map(x=>String(x).padStart(2,'0')).join(':')
 const all=Object.keys(sources)
-export default function Mock(){
+export default function Mock({source}:{source?:string}){
   const [a,set]=useState(restore)
-  const [balanced,mode]=useState(true)
+  const [balanced,mode]=useState(!source)
   const [selected,select]=useState(chapters)
-  const [tags,filter]=useState(all)
+  const [tags,filter]=useState(source&&all.includes(source)?[source]:all)
   const [minutes,duration]=useState(45)
   const [now,tick]=useState(Date.now)
   const [confirm,ask]=useState(false)
@@ -107,8 +107,8 @@ export default function Mock(){
       <small>Câu {j+1} · Chương {q.ch} · {q.tags.map(t=>sources[t]).join(' / ')}</small>
       <h3>{q.q}</h3>
       <p>{a.answers[j]===null?'Bỏ trống':(right(j)?'Đúng':'Sai')+' · Bạn chọn: '+q.o[a.answers[j]!]}</p>
-      <strong>Đáp án đúng: {'ABCD'[q.a]}. {q.o[q.a]}</strong>
-      <p>Giải thích: {q.e}</p>
+      <strong>Đáp án đúng: {'ABCDEF'[q.a]}. {q.o[q.a]}</strong>
+      <p>{q.e?'Giải thích: '+q.e:'Nguồn đối chiếu: '+q.tags.map(t=>sources[t]).join(', ')+' · '+q.ref+' (tài liệu chỉ có đáp án)'}</p>
     </article>)}
   </div>
   const left=Math.max(0,Math.ceil((a.end-now)/1000))
@@ -121,7 +121,7 @@ export default function Mock(){
       {x.o.map((o,k)=><button key={k} className="mockOption" aria-pressed={a.answers[i]===k} onClick={()=>{
         const answers=a.answers.slice()
         answers[i]=k;update({answers})
-      }}><b>{'ABCD'[k]}.</b> {o}</button>)}
+      }}><b>{'ABCDEF'[k]}.</b> {o}</button>)}
       <div className="mockBar"><button disabled={!i} onClick={()=>update({index:i-1})}>Câu trước</button>
       <button disabled={done===40} onClick={()=>update({index:a.answers.indexOf(null)})}>Câu chưa làm</button>
       <button disabled={i===39} onClick={()=>update({index:i+1})}>Câu sau</button></div>

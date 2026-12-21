@@ -44,7 +44,7 @@ try {
  await p.locator('.mockReview').first().waitFor()
  const reviews=await p.locator('.mockReview').allInnerTexts()
  assert.equal(reviews.length,40)
- assert.ok(reviews.every(s=>/Đáp án đúng: [A-D]\. .+/.test(s)&&/Giải thích: .+/.test(s)&&!s.includes('undefined')))
+ assert.ok(reviews.every(s=>/Đáp án đúng: [A-F]\. .+/.test(s)&&/(Giải thích|Nguồn đối chiếu): .+/.test(s)&&!s.includes('undefined')))
  assert.deepEqual([1,2,3].map(c=>reviews.filter(s=>s.includes('· Chương '+c+' ·')).length).sort(),[13,13,14])
  await fits()
  await btn('Tạo đề mới').click()
