@@ -1,13 +1,15 @@
 import {useState} from 'react'
 import file from './practice40.json'
+import theory from './theory40.json'
 
 type Attempt={answers:Record<string,number>;done:boolean}
-const storageKey='sp1031.practice.pdf40.v1'
+
 const fresh=():Attempt=>({answers:{},done:false})
 const option=(i:number,text:string)=>'ABCD'[i]+'. '+text
 
-export default function ImportedExam(){
-  const qs=file.questions
+export default function ImportedExam({isTheory=false}:{isTheory?:boolean}){
+  const storageKey=isTheory?'sp1031.practice.theory40.v1':'sp1031.practice.pdf40.v1'
+  const {title,questions:qs}=isTheory?theory:file
   const [attempt,setAttempt]=useState<Attempt>(()=>{
     try{
       const data=JSON.parse(localStorage.getItem(storageKey)||'null')
@@ -29,14 +31,14 @@ export default function ImportedExam(){
   const solution=reference||attempt.done
   return <>
     <a href="#practice">← Chọn bộ đề</a>
-    <header className="pagehead"><h1>{file.title}</h1><p>Ba chương · {total} câu · Thời gian gợi ý {file.suggestedMinutes} phút. Mỗi câu đúng được 1 điểm, theo PDF.</p></header>
+    <header className="pagehead"><h1>{title}</h1>{isTheory?<p>Chọn một phương án đúng nhất cho mỗi câu. Mỗi câu đúng được 1 điểm.</p>:<p>Ba chương · {total} câu · Thời gian gợi ý {file.suggestedMinutes} phút. Mỗi câu đúng được 1 điểm, theo PDF.</p>}</header>
     <div className="tabs">
       <button className={!reference?'on':''} aria-pressed={!reference} onClick={()=>setReference(false)}>{attempt.done?'Kết quả bài làm':'Làm đề'}</button>
       <button className={reference?'on':''} aria-pressed={reference} onClick={()=>setReference(true)}>Đáp án & giải thích</button>
-      <a href={file.pdf} download={file.sourceFile}>Tải PDF gốc (kèm đáp án)</a>
-      <a href={file.pdf+'#page=7'} target="_blank" rel="noreferrer">Mở trang đáp án PDF ↗</a>
+      {!isTheory&&<><a href={file.pdf} download={file.sourceFile}>Tải PDF gốc (kèm đáp án)</a>
+      <a href={file.pdf+'#page=7'} target="_blank" rel="noreferrer">Mở trang đáp án PDF ↗</a></>}
     </div>
-    <p className="source">Câu hỏi, thứ tự phương án, đáp án và lời giải được nhập từ tệp bạn cung cấp. Đề luyện tham khảo, không phải đề thi chính thức. Liên kết ôn bài là gợi ý thêm của website.</p>
+    {isTheory?<p className="source">Câu hỏi và đáp án đúng theo tài liệu ôn tập. Ba phương án còn lại và lời giải từng câu do website biên soạn.</p>:<p className="source">Câu hỏi, thứ tự phương án, đáp án và lời giải được nhập từ tệp bạn cung cấp. Đề luyện tham khảo, không phải đề thi chính thức. Liên kết ôn bài là gợi ý thêm của website.</p>}
     {warning&&<p className="call" role="alert">Trình duyệt chưa lưu được bài làm. Hãy giữ trang mở đến khi xem kết quả.</p>}
     {attempt.done&&!reference&&<section className="panel" aria-label="Kết quả đề 40 câu">
       <h2>Kết quả: {score}/{total} điểm</h2><p>{score} câu đúng · {answered-score} câu sai · {total-answered} câu bỏ trống.</p>
@@ -52,16 +54,16 @@ export default function ImportedExam(){
         {!reference&&<p>Bạn chọn: {attempt.answers[q.n]===undefined?'Chưa trả lời':option(attempt.answers[q.n],q.choices[attempt.answers[q.n]])}</p>}
         <p><strong>Đáp án đúng: {option(q.correct,q.choices[q.correct])}</strong></p>
         <p>{q.why}</p>
-        <p className="source">Nguồn PDF: câu hỏi trang {q.page} · đáp án và giải thích trang {q.answerPage}.</p>
+        {isTheory?<p className="source">Câu hỏi và đáp án gốc: trang {q.page} · Giải thích bổ sung</p>:<p className="source">Nguồn PDF: câu hỏi trang {q.page} · đáp án và giải thích trang {q.answerPage}.</p>}
         <a href={'#lesson/'+q.lesson}>Ôn lại bài liên quan →</a>
       </article>)}
-      <details className="panel"><summary>Hai cách hỏi dễ nhầm · ghi chú trong PDF</summary><p><b>Sinh viên 5 tốt:</b> Hỏi “nguyên lý nào?” → mối liên hệ phổ biến. Hỏi “quan điểm phương pháp luận nào?” → quan điểm toàn diện.</p><p><b>Chị Dậu trong Tắt đèn:</b> Hỏi “mâu thuẫn gì?” → mâu thuẫn giai cấp. Hỏi “hành động cho thấy điều gì?” → sự phản kháng của người nông dân bị áp bức.</p></details>
+      {!isTheory&&<details className="panel"><summary>Hai cách hỏi dễ nhầm · ghi chú trong PDF</summary><p><b>Sinh viên 5 tốt:</b> Hỏi “nguyên lý nào?” → mối liên hệ phổ biến. Hỏi “quan điểm phương pháp luận nào?” → quan điểm toàn diện.</p><p><b>Chị Dậu trong Tắt đèn:</b> Hỏi “mâu thuẫn gì?” → mâu thuẫn giai cấp. Hỏi “hành động cho thấy điều gì?” → sự phản kháng của người nông dân bị áp bức.</p></details>}
     </section>:<>
       <p role="status">Đã trả lời {answered}/{total} câu. Bạn có thể đổi lựa chọn trước khi nộp. Câu bỏ trống không được điểm.</p>
       {qs.map(q=><fieldset className="panel" key={q.n}>
         <legend><b>Câu {q.n}.</b> {q.prompt}</legend>
         {q.choices.map((text,i)=><label className="examChoice" key={i}>
-          <input type="radio" name={'pdf40-q'+q.n} checked={attempt.answers[q.n]===i} onChange={()=>{setConfirmSubmit(false);save({...attempt,answers:{...attempt.answers,[q.n]:i}})}}/>
+          <input type="radio" name={(isTheory?'theory40-q':'pdf40-q')+q.n} checked={attempt.answers[q.n]===i} onChange={()=>{setConfirmSubmit(false);save({...attempt,answers:{...attempt.answers,[q.n]:i}})}}/>
           <span>{option(i,text)}</span>
         </label>)}
       </fieldset>)}

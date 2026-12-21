@@ -1,0 +1,605 @@
+{
+  "title": "Đề 40 câu lý thuyết",
+  "questions": [
+    {
+      "n": 1,
+      "prompt": "Triết học ra đời vào khoảng từ thế kỷ thứ VIII đến thế kỷ VI trước Công nguyên và phát triển mạnh mẽ ở",
+      "choices": [
+        "Ai Cập, La Mã, Ba Tư",
+        "Trung Quốc, Ấn Độ, Hy Lạp",
+        "Trung Quốc, La Mã, Ai Cập",
+        "Ấn Độ, Ba Tư, La Mã"
+      ],
+      "correct": 1,
+      "lesson": "khai-niem",
+      "why": "Ba trung tâm được nêu trong mốc lịch sử này là Trung Quốc, Ấn Độ và Hy Lạp. Đừng nhầm với danh sách các nền văn minh cổ đại nói chung.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 2,
+      "prompt": "Phép biện chứng duy vật đã khẳng định ranh giới giữa tất nhiên với ngẫu nhiên có tính chất",
+      "choices": [
+        "tuyệt đối",
+        "bất biến trong mọi điều kiện",
+        "thuần túy chủ quan",
+        "tương đối"
+      ],
+      "correct": 3,
+      "lesson": "nguyen-nhan",
+      "why": "Một sự kiện có thể là tất nhiên trong mối liên hệ này nhưng là ngẫu nhiên trong mối liên hệ khác. Tính tương đối không có nghĩa là do người quan sát tùy ý quyết định.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 3,
+      "prompt": "Mục đích cuối cùng thể hiện trong các học thuyết của Mác và Ăngghen là nhằm giải phóng",
+      "choices": [
+        "riêng những người lao động trong công nghiệp",
+        "giai cấp tư sản khỏi sự lệ thuộc vào địa chủ",
+        "riêng giai cấp nông dân và thợ thủ công",
+        "giai cấp công nhân, con người và nhân loại"
+      ],
+      "correct": 3,
+      "lesson": "chuc-nang",
+      "why": "Mục tiêu giải phóng giai cấp công nhân gắn với giải phóng con người và toàn nhân loại, không dừng ở lợi ích của một nhóm nghề nghiệp.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 4,
+      "prompt": "Hạn chế trong quan điểm về vật chất của chủ nghĩa duy vật máy móc, siêu hình thế kỷ XV - XVIII là",
+      "choices": [
+        "đồng nhất vật chất với cảm giác của chủ thể",
+        "coi vật chất là sản phẩm của tinh thần tuyệt đối",
+        "đồng nhất vật chất với khối lượng",
+        "phân biệt vật chất với các thuộc tính vật lý cụ thể"
+      ],
+      "correct": 2,
+      "lesson": "vat-chat",
+      "why": "Khối lượng là một thuộc tính vật lý, không phải tiêu chí bao quát để định nghĩa phạm trù vật chất. Hai cách giải thích bằng cảm giác hay tinh thần thuộc lập trường duy tâm.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 5,
+      "prompt": "Trong phép biện chứng duy vật, quy luật chuyển hóa từ những sự thay đổi về lượng dẫn đến sự thay đổi về chất và ngược lại chỉ ra",
+      "choices": [
+        "cách thức của sự vận động, phát triển",
+        "nguồn gốc và động lực bên trong của sự phát triển",
+        "khuynh hướng chung của quá trình phát triển",
+        "tiêu chuẩn kiểm tra tính đúng đắn của nhận thức"
+      ],
+      "correct": 0,
+      "lesson": "luong-chat",
+      "why": "Tích lũy về lượng và bước nhảy về chất trả lời câu hỏi phát triển bằng cách nào. Nguồn gốc gắn với mâu thuẫn, còn khuynh hướng gắn với phủ định của phủ định.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 6,
+      "prompt": "Triết học Mác - Lênin khẳng định nguyên nhân và kết quả có thể",
+      "choices": [
+        "chuyển hóa lẫn nhau",
+        "đổi chỗ tùy ý trong cùng một quan hệ nhân quả",
+        "được xác định chỉ bằng thứ tự trước và sau",
+        "tồn tại độc lập, không cần quan hệ sinh thành"
+      ],
+      "correct": 0,
+      "lesson": "nguyen-nhan",
+      "why": "Kết quả của quá trình này có thể trở thành nguyên nhân của quá trình khác. Điều đó không cho phép đảo ngược tùy ý nguyên nhân và kết quả trong cùng quan hệ.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 7,
+      "prompt": "Khi nghiên cứu sự vận động, phát triển của các mặt đối lập, quy luật mâu thuẫn trong phép biện chứng duy vật khẳng định rằng sự thống nhất của các mặt đối lập mang tính",
+      "choices": [
+        "tuyệt đối, vĩnh viễn",
+        "tuyệt đối, không phụ thuộc điều kiện",
+        "bất biến trong suốt quá trình phát triển",
+        "tương đối, tạm thời"
+      ],
+      "correct": 3,
+      "lesson": "mau-thuan",
+      "why": "Sự thống nhất gắn với trạng thái tương đối ổn định của sự vật trong những điều kiện nhất định. Đừng gán tính tuyệt đối của đấu tranh cho sự thống nhất.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 8,
+      "prompt": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là SAI?",
+      "choices": [
+        "Một nội dung có thể được biểu hiện bằng nhiều hình thức",
+        "Một nội dung chỉ có một hình thức và ngược lại",
+        "Hình thức có thể tác động trở lại nội dung",
+        "Nội dung giữ vai trò quyết định đối với hình thức"
+      ],
+      "correct": 1,
+      "lesson": "noi-dung",
+      "why": "Đề yêu cầu chọn phát biểu SAI. Nội dung và hình thức không tương ứng một đối một: cùng nội dung có thể có nhiều cách tổ chức và một hình thức có thể chứa các nội dung khác nhau.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 9,
+      "prompt": "Theo triết học Mác - Lênin, phép biện chứng là học thuyết về",
+      "choices": [
+        "sự ổn định của các sự vật khi tách khỏi nhau",
+        "mối liên hệ phổ biến và về sự phát triển dưới hình thức hoàn bị nhất",
+        "phương pháp quy mọi biến đổi về dịch chuyển cơ học",
+        "các quy tắc hình thức để lập luận không mâu thuẫn"
+      ],
+      "correct": 1,
+      "lesson": "nguyen-ly",
+      "why": "Hai nội dung khái quát là mối liên hệ phổ biến và sự phát triển. Phép biện chứng không thu hẹp vào vận động cơ học hay quy tắc suy luận hình thức.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 10,
+      "prompt": "Khi Democritos xem “Atom” là yếu tố đầu tiên cơ bản tạo nên thế giới, ông đã thể hiện quan điểm triết học của",
+      "choices": [
+        "chủ nghĩa duy vật chất phác",
+        "chủ nghĩa duy vật siêu hình thời cận đại",
+        "chủ nghĩa duy tâm khách quan",
+        "chủ nghĩa duy vật biện chứng"
+      ],
+      "correct": 0,
+      "lesson": "vat-chat",
+      "why": "Đêmôcrít tìm cơ sở vật chất của thế giới ở nguyên tử. Đây là duy vật cổ đại, không phải mô hình cơ giới của thời cận đại hay duy vật biện chứng về sau.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 11,
+      "prompt": "Vào những năm 40 của thế kỷ XIX, một trong những nhân tố chính trị - xã hội quan trọng cho sự ra đời của triết học Mác là sự xuất hiện của",
+      "choices": [
+        "giai cấp tư sản lần đầu tiên trong lịch sử với tư cách một giai cấp kinh tế",
+        "giai cấp vô sản trên vũ đài lịch sử với tính cách một lực lượng chính trị - xã hội độc lập",
+        "giai cấp địa chủ phong kiến với tư cách lực lượng lãnh đạo phong trào công nhân",
+        "tầng lớp trí thức công nghiệp với tư cách lực lượng thay thế giai cấp vô sản"
+      ],
+      "correct": 1,
+      "lesson": "su-ra-doi",
+      "why": "Điểm mới là công nhân tham gia đấu tranh như một lực lượng chính trị độc lập, chứ không phải lúc này công nhân mới xuất hiện trong sản xuất.",
+      "page": 1,
+      "answerPage": 1
+    },
+    {
+      "n": 12,
+      "prompt": "Giữa những năm 40 của thế kỷ XIX, triết học Mác ra đời trong điều kiện phương thức sản xuất tư bản chủ nghĩa đã trở thành",
+      "choices": [
+        "một hình thức kinh tế mới chỉ manh nha trong lòng chế độ phong kiến",
+        "phương thức sản xuất đã bị thay thế bởi sản xuất xã hội chủ nghĩa",
+        "một bộ phận phụ thuộc của kinh tế lãnh địa phong kiến",
+        "phương thức sản xuất thống trị"
+      ],
+      "correct": 3,
+      "lesson": "su-ra-doi",
+      "why": "Ở các nước tư bản phát triển tại Tây Âu lúc bấy giờ, phương thức sản xuất tư bản chủ nghĩa đã chiếm vị trí thống trị. Không suy rộng thành mọi quốc gia trên thế giới.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 13,
+      "prompt": "Khi đưa ra quan điểm vật chất quyết định ý thức, chủ nghĩa duy vật biện chứng đã khẳng định vật chất quyết định",
+      "choices": [
+        "nguồn gốc và kết cấu của ý thức, còn nội dung do ý thức tự sinh ra",
+        "nội dung của ý thức nhưng không chi phối sự vận động và phát triển của nó",
+        "nguồn gốc, nội dung, bản chất, kết cấu, sự vận động và phát triển của ý thức",
+        "sự phát triển của ý thức nhưng không quyết định nguồn gốc và bản chất của nó"
+      ],
+      "correct": 2,
+      "lesson": "quan-he-vat-chat",
+      "why": "Đáp án trong đề bao quát cả sự hình thành lẫn biến đổi của ý thức. Vai trò quyết định của vật chất không loại bỏ tính năng động, sáng tạo của ý thức.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 14,
+      "prompt": "Khi triết gia Berkeley khẳng định: mọi sự vật, hiện tượng chỉ là phức hợp những cảm giác của cá nhân con người là ông đã biểu hiện lập trường của",
+      "choices": [
+        "chủ nghĩa duy vật chất phác",
+        "chủ nghĩa duy vật biện chứng",
+        "chủ nghĩa duy tâm khách quan",
+        "chủ nghĩa duy tâm chủ quan"
+      ],
+      "correct": 3,
+      "lesson": "van-de-co-ban",
+      "why": "Dấu hiệu là cảm giác của từng chủ thể được coi là cơ sở của sự vật. Duy tâm khách quan lại lấy một thực thể tinh thần độc lập với cá nhân làm điểm xuất phát.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 15,
+      "prompt": "Tri thức của học phần triết học Mác - Lênin xác định: biện chứng là khái niệm dùng để chỉ những mối liên hệ qua lại lẫn nhau, sự vận động và phát triển của bản thân",
+      "choices": [
+        "các khái niệm thuần túy tách khỏi hiện thực",
+        "sự vật, hiện tượng",
+        "các quy tắc suy luận hình thức bất biến",
+        "những ý niệm do cá nhân tùy ý đặt ra"
+      ],
+      "correct": 1,
+      "lesson": "phuong-phap",
+      "why": "Cụm “bản thân” nhấn mạnh các liên hệ và quá trình biến đổi vốn có của đối tượng, không phải những liên hệ do người quan sát tùy đặt.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 16,
+      "prompt": "Triết học Mác - Lênin xác định hạt nhân của phép biện chứng duy vật là",
+      "choices": [
+        "quy luật lượng – chất",
+        "quy luật phủ định của phủ định",
+        "quy luật đồng nhất của lôgic hình thức",
+        "quy luật mâu thuẫn"
+      ],
+      "correct": 3,
+      "lesson": "mau-thuan",
+      "why": "Quy luật thống nhất và đấu tranh của các mặt đối lập được gọi là hạt nhân vì nó giải thích nguồn gốc, động lực bên trong của vận động và phát triển.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 17,
+      "prompt": "Vào những năm 40 của thế kỷ XIX, giai cấp đã phát triển mạnh mẽ cùng với sự phát triển của phương thức sản xuất tư bản chủ nghĩa là",
+      "choices": [
+        "giai cấp chủ nô và giai cấp nô lệ",
+        "giai cấp vô sản và giai cấp tư sản",
+        "giai cấp địa chủ và giai cấp nông nô",
+        "giai cấp quý tộc phong kiến và giai cấp chủ nô"
+      ],
+      "correct": 1,
+      "lesson": "su-ra-doi",
+      "why": "Sự mở rộng của sản xuất tư bản gắn với hai giai cấp cơ bản: tư sản sở hữu tư liệu sản xuất và vô sản làm thuê.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 18,
+      "prompt": "Thuật ngữ “Triết học” φιλοσοφία (tiếng Hy Lạp) có nghĩa là",
+      "choices": [
+        "nghệ thuật thuyết phục",
+        "sự chiêm nghiệm thần linh",
+        "yêu mến sự thông thái",
+        "khoa học về giới tự nhiên"
+      ],
+      "correct": 2,
+      "lesson": "khai-niem",
+      "why": "Trong cách giải nghĩa thuật ngữ Hy Lạp, philo gợi tình yêu, còn sophia nghĩa là sự thông thái. Đối tượng nghiên cứu thời cổ không phải nghĩa từ nguyên.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 19,
+      "prompt": "Theo triết học Mác - Lênin, nguồn gốc xã hội của chủ nghĩa duy tâm là do",
+      "choices": [
+        "đồng nhất vật chất với một vật thể cụ thể trong tự nhiên",
+        "tách riêng một khâu của nhận thức rồi tuyệt đối hóa khâu đó",
+        "tách rời lao động trí óc với lao động chân tay và đề cao lao động trí óc",
+        "đề cao lao động chân tay và phủ nhận vai trò lao động trí óc"
+      ],
+      "correct": 2,
+      "lesson": "van-de-co-ban",
+      "why": "Câu hỏi nhắm đến nguồn gốc xã hội: sự tách biệt và đề cao lao động trí óc. Tuyệt đối hóa một khâu nhận thức thuộc cách giải thích về nguồn gốc nhận thức.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 20,
+      "prompt": "Theo quy luật phủ định của phủ định, khuynh hướng của sự phát triển được biểu thị bằng đường",
+      "choices": [
+        "thẳng đi lên không có bước lùi",
+        "xoáy ốc đi lên",
+        "tròn khép kín trở về nguyên trạng",
+        "ngang biểu thị sự lặp lại bất biến"
+      ],
+      "correct": 1,
+      "lesson": "phu-dinh",
+      "why": "Đường xoáy ốc diễn tả sự lặp lại một số đặc điểm cũ trên cơ sở mới, ở trình độ cao hơn. Nó không hàm ý tiến bộ theo một đường thẳng.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 21,
+      "prompt": "Phép biện chứng duy vật nghiên cứu mối liên hệ",
+      "choices": [
+        "riêng có của từng hệ sinh thái",
+        "đặc thù của một phương thức sản xuất",
+        "chỉ có trong tư duy lý luận",
+        "phổ biến nhất"
+      ],
+      "correct": 3,
+      "lesson": "nguyen-ly",
+      "why": "Các khoa học cụ thể nghiên cứu mối liên hệ đặc thù. Phép biện chứng duy vật khái quát những mối liên hệ phổ biến nhất trong tự nhiên, xã hội và tư duy.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 22,
+      "prompt": "Khi xem xét về nguồn gốc xã hội và lập trường giai cấp, thì chủ nghĩa duy vật thường gắn với lợi ích của",
+      "choices": [
+        "các lực lượng muốn bảo tồn trật tự cũ trong mọi thời đại",
+        "riêng tầng lớp tăng lữ của các xã hội cổ đại",
+        "giai cấp và lực lượng tiến bộ trong lịch sử",
+        "một giai cấp duy nhất không đổi qua mọi thời kỳ"
+      ],
+      "correct": 2,
+      "lesson": "van-de-co-ban",
+      "why": "Từ “thường” chỉ một xu hướng lịch sử. Không nên hiểu mọi nhà duy vật đều thuộc cùng một giai cấp hoặc thời đại.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 23,
+      "prompt": "Ăngghen xác định đối tượng nghiên cứu của phép biện chứng là khoa học về",
+      "choices": [
+        "những định luật đặc thù của vận động cơ học",
+        "những quy luật phổ biến nhất của mọi vận động",
+        "những quy tắc lập luận chỉ áp dụng trong tư duy",
+        "những quy luật riêng của quá trình sản xuất vật chất"
+      ],
+      "correct": 1,
+      "lesson": "nguyen-ly",
+      "why": "Đối tượng của phép biện chứng là quy luật chung của vận động và phát triển, không giới hạn trong một ngành khoa học hay một lĩnh vực riêng.",
+      "page": 2,
+      "answerPage": 2
+    },
+    {
+      "n": 24,
+      "prompt": "Dựa vào điều kiện kinh tế - xã hội, nguồn gốc lý luận và tiền đề khoa học tự nhiên, có thể khẳng định triết học Mác ra đời là",
+      "choices": [
+        "tất yếu lịch sử",
+        "một sự trùng hợp ngẫu nhiên giữa các phát minh",
+        "kết quả thuần túy của ý chí cá nhân",
+        "sự sao chép nguyên vẹn triết học cổ điển Đức"
+      ],
+      "correct": 0,
+      "lesson": "su-ra-doi",
+      "why": "Các điều kiện xã hội và tiền đề tri thức tạo nên tính tất yếu lịch sử. Điều đó vẫn thừa nhận vai trò sáng tạo của Mác và Ăngghen.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 25,
+      "prompt": "Phạm trù triết học dùng để chỉ “Những mặt, những thuộc tính không những có ở một sự vật, hiện tượng, mà còn lặp lại trong nhiều sự vật, hiện tượng khác” được gọi là",
+      "choices": [
+        "cái riêng",
+        "cái chung",
+        "cái đơn nhất",
+        "cái ngẫu nhiên"
+      ],
+      "correct": 1,
+      "lesson": "cai-rieng",
+      "why": "Dấu hiệu nhận diện là thuộc tính lặp lại ở nhiều đối tượng. Cái riêng là một đối tượng cụ thể, còn cái đơn nhất là nét không lặp lại.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 26,
+      "prompt": "Trong nguyên lý mối liên hệ phổ biến của phép biện chứng duy vật, các mối liên hệ có những tính chất nào?",
+      "choices": [
+        "Tính chủ quan – tính phổ biến – tính đa dạng",
+        "Tính khách quan – tính biệt lập – tính đa dạng",
+        "Tính khách quan - tính phổ biến - tính đa dạng",
+        "Tính khách quan – tính phổ biến – tính đồng nhất"
+      ],
+      "correct": 2,
+      "lesson": "nguyen-ly",
+      "why": "Các mối liên hệ có thực, có mặt trong mọi lĩnh vực nhưng khác nhau về hình thức và vai trò. Phổ biến không có nghĩa là đồng nhất.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 27,
+      "prompt": "Phạm trù triết học dùng để chỉ các mặt, các đặc điểm chỉ có ở một sự vật, hiện tượng mà không lặp lại ở sự vật, hiện tượng nào khác được gọi là",
+      "choices": [
+        "cái đơn nhất",
+        "cái riêng",
+        "cái chung",
+        "cái tất nhiên"
+      ],
+      "correct": 0,
+      "lesson": "cai-rieng",
+      "why": "Đề hỏi về mặt hay thuộc tính không lặp lại, không phải toàn bộ sự vật riêng lẻ. Một cái riêng có thể chứa cả cái chung lẫn cái đơn nhất.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 28,
+      "prompt": "Lý luận nhận thức duy vật biện chứng cho rằng sự phản ánh một vài thuộc tính bên ngoài của đối tượng, khi đối tượng tiếp xúc trực tiếp với chủ thể nhận thức là",
+      "choices": [
+        "cảm giác",
+        "tri giác",
+        "biểu tượng",
+        "khái niệm"
+      ],
+      "correct": 0,
+      "lesson": "nhan-thuc",
+      "why": "Cảm giác phản ánh riêng từng thuộc tính khi đối tượng trực tiếp tác động vào giác quan. Tri giác tổng hợp thành hình ảnh tương đối trọn vẹn của đối tượng.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 29,
+      "prompt": "Trong triết học Mác - Lênin, mối liên hệ phổ biến, khách quan, bản chất, bền vững, tất yếu giữa các đối tượng và nhất định tác động khi có các điều kiện phù hợp được gọi là",
+      "choices": [
+        "quy luật",
+        "hiện tượng",
+        "khả năng",
+        "sự trùng hợp ngẫu nhiên"
+      ],
+      "correct": 0,
+      "lesson": "nguyen-ly",
+      "why": "Quy luật là mối liên hệ bản chất, tất yếu, tương đối bền vững và có hiệu lực khi đủ điều kiện. Chỉ thấy hai sự kiện xảy ra đồng thời chưa đủ xác lập quy luật.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 30,
+      "prompt": "Những phát minh lớn của khoa học tự nhiên cuối thế kỷ XIX đầu thế kỷ XX đã chỉ rõ tính hạn chế và sự bất lực của phương pháp tư duy",
+      "choices": [
+        "biện chứng duy vật",
+        "phân tích kết hợp tổng hợp",
+        "trừu tượng hóa khoa học",
+        "siêu hình"
+      ],
+      "correct": 3,
+      "lesson": "phuong-phap",
+      "why": "Những phát hiện mới về cấu trúc vật chất làm bộc lộ giới hạn của lối nhìn bất biến, cô lập. Chúng không phủ định giá trị của phân tích hay trừu tượng hóa.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 31,
+      "prompt": "Ở Tây Âu thời trung cổ, khi quyền lực của Giáo hội bao trùm mọi lĩnh vực đời sống xã hội thì đã xảy ra hiện tượng",
+      "choices": [
+        "triết học tự nhiên thay thế thần học và trở thành nền tảng duy nhất của giáo dục",
+        "triết học trở thành nô lệ của thần học, nền triết học tự nhiên bị thay bằng nền triết học kinh viện",
+        "triết học tách hẳn khỏi thần học và lấy thực nghiệm làm phương pháp chủ đạo",
+        "triết học kinh viện bị thay thế hoàn toàn bằng triết học duy vật cơ giới"
+      ],
+      "correct": 1,
+      "lesson": "khai-niem",
+      "why": "Trong bối cảnh Tây Âu trung cổ mà đề mô tả, triết học kinh viện chủ yếu dùng lập luận để diễn giải, bảo vệ giáo lý. Không nhầm giai đoạn này với thời cận đại.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 32,
+      "prompt": "Lý luận nhận thức của chủ nghĩa duy vật biện chứng cho rằng khâu trung gian chuyển từ nhận thức cảm tính lên nhận thức lý tính là",
+      "choices": [
+        "cảm giác",
+        "tri giác",
+        "biểu tượng",
+        "phán đoán"
+      ],
+      "correct": 2,
+      "lesson": "nhan-thuc",
+      "why": "Biểu tượng tái hiện hình ảnh khi đối tượng không còn tác động trực tiếp và đã có yếu tố khái quát. Nó vẫn thuộc cảm tính nhưng là khâu chuyển tiếp lên lý tính.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 33,
+      "prompt": "Nguyên lý về sự phát triển của phép biện chứng duy vật khẳng định sự phát triển có",
+      "choices": [
+        "tính chủ quan – tính phổ biến – tính đa dạng – tính kế thừa",
+        "tính khách quan - tính phổ biến - tính đa dạng – tính kế thừa",
+        "tính khách quan – tính phổ biến – tính đồng nhất – tính kế thừa",
+        "tính khách quan – tính biệt lập – tính đa dạng – tính lặp lại nguyên trạng"
+      ],
+      "correct": 1,
+      "lesson": "nguyen-ly",
+      "why": "Phát triển có cơ sở khách quan, diễn ra trong nhiều lĩnh vực với hình thức đa dạng và kế thừa có chọn lọc những yếu tố còn phù hợp.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 34,
+      "prompt": "Sắp xếp theo trật tự các tính chất biểu hiện sự vận động và phát triển của chủ nghĩa duy vật theo đúng trình tự phát triển của tư duy triết học",
+      "choices": [
+        "siêu hình – chất phác – biện chứng",
+        "chất phác – biện chứng – siêu hình",
+        "biện chứng – siêu hình – chất phác",
+        "chất phác – siêu hình – biện chứng"
+      ],
+      "correct": 3,
+      "lesson": "van-de-co-ban",
+      "why": "Duy vật chất phác gắn với thời cổ đại, duy vật siêu hình phát triển mạnh thời cận đại, rồi đến duy vật biện chứng do Mác và Ăngghen xây dựng.",
+      "page": 3,
+      "answerPage": 3
+    },
+    {
+      "n": 35,
+      "prompt": "Mác và Ăngghen đã thực hiện bước chuyển lập trường từ dân chủ cách mạng và nhân đạo chủ nghĩa sang lập trường của",
+      "choices": [
+        "giai cấp tư sản và chủ nghĩa tự do cổ điển",
+        "giai cấp địa chủ và chủ nghĩa bảo thủ",
+        "tầng lớp tiểu tư sản và chủ nghĩa cải lương",
+        "giai cấp công nhân và nhân đạo cộng sản"
+      ],
+      "correct": 3,
+      "lesson": "phat-trien-triet-mac",
+      "why": "Câu này hỏi về lập trường giai cấp và định hướng nhân đạo. Hai ông chuyển sang lập trường của giai cấp công nhân, gắn giải phóng con người với chủ nghĩa cộng sản.",
+      "page": 4,
+      "answerPage": 4
+    },
+    {
+      "n": 36,
+      "prompt": "Triết học Mác - Lênin nhận định mặt trái cơ bản nhất trong sự phát triển của chủ nghĩa tư bản là tình trạng",
+      "choices": [
+        "phân công chuyên môn ngày càng sâu trong các xưởng sản xuất",
+        "sự mở rộng thị trường và giao lưu hàng hóa giữa các quốc gia",
+        "bóc lột, nô dịch, thống trị người lao động ngày càng gay gắt",
+        "sự tập trung lao động tại các trung tâm công nghiệp"
+      ],
+      "correct": 2,
+      "lesson": "su-ra-doi",
+      "why": "Chuyên môn hóa, mở rộng thị trường hay đô thị hóa mô tả thay đổi trong sản xuất. Đáp án tập trung vào quan hệ áp bức và bóc lột người lao động.",
+      "page": 4,
+      "answerPage": 4
+    },
+    {
+      "n": 37,
+      "prompt": "Một trong những điều kiện lịch sử - xã hội quan trọng dẫn đến sự ra đời triết học Mác là thực tiễn đấu tranh của",
+      "choices": [
+        "giai cấp chủ nô với giai cấp nô lệ",
+        "giai cấp vô sản với giai cấp tư sản",
+        "giai cấp nông nô với địa chủ phong kiến",
+        "giai cấp tư sản với quý tộc phong kiến trong cách mạng tư sản"
+      ],
+      "correct": 1,
+      "lesson": "su-ra-doi",
+      "why": "Phong trào công nhân chống giai cấp tư sản đặt ra nhu cầu về lý luận chỉ đạo cuộc đấu tranh của giai cấp vô sản.",
+      "page": 4,
+      "answerPage": 4
+    },
+    {
+      "n": 38,
+      "prompt": "Khi Hegel khẳng định: ý niệm tuyệt đối có trước thế giới tự nhiên có sau, ông đã thể hiện lập trường của",
+      "choices": [
+        "chủ nghĩa duy tâm chủ quan",
+        "chủ nghĩa duy vật siêu hình",
+        "chủ nghĩa duy vật biện chứng",
+        "chủ nghĩa duy tâm khách quan"
+      ],
+      "correct": 3,
+      "lesson": "van-de-co-ban",
+      "why": "Ý niệm tuyệt đối được coi là có trước tự nhiên và không phụ thuộc cảm giác cá nhân. Đó là dấu hiệu của duy tâm khách quan.",
+      "page": 4,
+      "answerPage": 4
+    },
+    {
+      "n": 39,
+      "prompt": "Từ năm 1841 đến năm 1844, tư tưởng triết học của Mác đã quá độ từ chủ nghĩa duy tâm và dân chủ cách mạng sang",
+      "choices": [
+        "chủ nghĩa duy vật và chủ nghĩa tự do tư sản",
+        "chủ nghĩa duy tâm khách quan và chủ nghĩa cộng sản",
+        "chủ nghĩa duy tâm chủ quan và chủ nghĩa cải lương",
+        "chủ nghĩa duy vật và chủ nghĩa cộng sản"
+      ],
+      "correct": 3,
+      "lesson": "phat-trien-triet-mac",
+      "why": "Cần xét đồng thời hai mặt của bước chuyển: về thế giới quan là duy vật, về lập trường chính trị là cộng sản.",
+      "page": 4,
+      "answerPage": 4
+    },
+    {
+      "n": 40,
+      "prompt": "Nguồn gốc lý luận trực tiếp của triết học Mác là kế thừa thế giới quan duy vật, vô thần của Feuerbach và nội dung hợp lý trong",
+      "choices": [
+        "phép biện chứng của Hegel",
+        "chủ nghĩa duy tâm chủ quan của Berkeley",
+        "phương pháp siêu hình của các nhà duy vật cơ giới",
+        "học thuyết ý niệm của Platon"
+      ],
+      "correct": 0,
+      "lesson": "su-ra-doi",
+      "why": "Mác và Ăngghen tiếp thu có phê phán hạt nhân hợp lý trong phép biện chứng của Hegel, không giữ nguyên nền tảng duy tâm của ông.",
+      "page": 4,
+      "answerPage": 4
+    }
+  ]
+}
